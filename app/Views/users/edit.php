@@ -1,0 +1,138 @@
+<?= $this->include('templates/header') ?>
+<?= $this->include('templates/navbar') ?>
+<?= $this->include('templates/sidebar') ?>
+
+<div class="content-wrapper">
+    <section class="content-header">
+        <div class="container-fluid">
+            <div class="row mb-2">
+                <div class="col-sm-6">
+                    <h1><?= $title ?></h1>
+                </div>
+                <div class="col-sm-6">
+                    <a href="<?= base_url('users') ?>" class="btn btn-secondary float-right">
+                        <i class="fas fa-arrow-left"></i> Kembali
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content">
+        <div class="container-fluid">
+            <div class="card">
+                <div class="card-body">
+                    <?php $errors = session()->getFlashdata('errors') ?: [] ?>
+                    <?php if (!empty($errors)): ?>
+                        <div class="alert alert-danger">
+                            <ul class="mb-0">
+                                <?php foreach ($errors as $error): ?>
+                                    <li><?= $error ?></li>
+                                <?php endforeach; ?>
+                            </ul>
+                        </div>
+                    <?php endif; ?>
+
+                    <?php if (session()->getFlashdata('success')): ?>
+                        <div class="alert alert-success">
+                            <?= session()->getFlashdata('success') ?>
+                        </div>
+                    <?php endif; ?>
+
+                    <form action="<?= base_url('users/edit/' . $user['id']) ?>" method="post">
+                        <?= csrf_field() ?>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="username">Username *</label>
+                                    <input type="text" name="username" class="form-control <?= isset($errors['username']) ? 'is-invalid' : '' ?>" value="<?= old('username', $user['username']) ?>" required>
+                                    <?php if (isset($errors['username'])): ?>
+                                        <div class="invalid-feedback">
+                                            <?= $errors['username'] ?>
+                                        </div>
+                                    <?php endif; ?>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="nama_lengkap">Nama Lengkap *</label>
+                                    <input type="text" name="nama_lengkap" class="form-control <?= isset($errors['nama_lengkap']) ? 'is-invalid' : '' ?>" value="<?= old('nama_lengkap', $user['nama_lengkap']) ?>" required>
+                                    <?php if (isset($errors['nama_lengkap'])): ?>
+                                        <div class="invalid-feedback">
+                                            <?= $errors['nama_lengkap'] ?>
+                                        </div>
+                                    <?php endif; ?>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" name="email" class="form-control <?= isset($errors['email']) ? 'is-invalid' : '' ?>" value="<?= old('email', $user['email']) ?>">
+                                    <?php if (isset($errors['email'])): ?>
+                                        <div class="invalid-feedback">
+                                            <?= $errors['email'] ?>
+                                        </div>
+                                    <?php endif; ?>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="role">Role *</label>
+                                    <select name="role" class="form-control <?= isset($errors['role']) ? 'is-invalid' : '' ?>" required>
+                                        <option value="">Pilih Role</option>
+                                        <option value="admin" <?= old('role', $user['role']) == 'admin' ? 'selected' : '' ?>>Admin</option>
+                                        <option value="staff_produksi" <?= old('role', $user['role']) == 'staff_produksi' ? 'selected' : '' ?>>Staff Produksi</option>
+                                        <option value="manager_produksi" <?= old('role', $user['role']) == 'manager_produksi' ? 'selected' : '' ?>>Manager Produksi</option>
+                                        <option value="qa" <?= old('role', $user['role']) == 'qa' ? 'selected' : '' ?>>QA</option>
+                                    </select>
+                                    <?php if (isset($errors['role'])): ?>
+                                        <div class="invalid-feedback">
+                                            <?= $errors['role'] ?>
+                                        </div>
+                                    <?php endif; ?>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="password">Password Baru</label>
+                                    <input type="password" name="password" class="form-control <?= isset($errors['password']) ? 'is-invalid' : '' ?>" placeholder="Kosongkan jika tidak ingin mengubah password">
+                                    <?php if (isset($errors['password'])): ?>
+                                        <div class="invalid-feedback">
+                                            <?= $errors['password'] ?>
+                                        </div>
+                                    <?php endif; ?>
+                                    <small class="form-text text-muted">Minimal 6 karakter</small>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-group">
+                                    <label for="is_active">Status</label>
+                                    <select name="is_active" class="form-control">
+                                        <option value="1" <?= old('is_active', $user['is_active']) == 1 ? 'selected' : '' ?>>Active</option>
+                                        <option value="0" <?= old('is_active', $user['is_active']) == 0 ? 'selected' : '' ?>>Inactive</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-save"></i> Update User
+                            </button>
+                            <a href="<?= base_url('users') ?>" class="btn btn-secondary">Batal</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<?= $this->include('templates/footer') ?>

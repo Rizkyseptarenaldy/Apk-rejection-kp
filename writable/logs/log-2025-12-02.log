@@ -1,0 +1,296 @@
+DEBUG - 2025-12-02 14:01:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:01:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:01:51 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:01:51 --> Method: GET
+DEBUG - 2025-12-02 14:01:51 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:01:51 --> Displaying login form
+DEBUG - 2025-12-02 14:01:51 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:02:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:02:09 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:02:09 --> Method: POST
+DEBUG - 2025-12-02 14:02:09 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:02:09 --> POST request detected
+DEBUG - 2025-12-02 14:02:09 --> POST data: Array
+(
+    [username] => admin
+    [password] => 12345
+)
+
+DEBUG - 2025-12-02 14:02:09 --> Login attempt - Username: 'admin', Password: '12345'
+DEBUG - 2025-12-02 14:02:09 --> All users in DB: 4
+DEBUG - 2025-12-02 14:02:09 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-02 14:02:09 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-02 14:02:09 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-02 14:02:09 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-02 14:02:09 --> User not found or inactive: admin
+DEBUG - 2025-12-02 14:02:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:02:09 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:02:09 --> Method: GET
+DEBUG - 2025-12-02 14:02:09 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:02:09 --> Displaying login form
+DEBUG - 2025-12-02 14:02:09 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:02:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:02:26 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:02:26 --> Method: POST
+DEBUG - 2025-12-02 14:02:26 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:02:26 --> POST request detected
+DEBUG - 2025-12-02 14:02:26 --> POST data: Array
+(
+    [username] => rikisetiyopambudi
+    [password] => rikisetiyopambudi
+)
+
+DEBUG - 2025-12-02 14:02:26 --> Login attempt - Username: 'rikisetiyopambudi', Password: 'rikisetiyopambudi'
+DEBUG - 2025-12-02 14:02:26 --> All users in DB: 4
+DEBUG - 2025-12-02 14:02:26 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-02 14:02:26 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-02 14:02:26 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-02 14:02:26 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-02 14:02:26 --> User not found or inactive: rikisetiyopambudi
+DEBUG - 2025-12-02 14:02:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:02:26 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:02:26 --> Method: GET
+DEBUG - 2025-12-02 14:02:26 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:02:26 --> Displaying login form
+DEBUG - 2025-12-02 14:02:26 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:03:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:03:04 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:03:04 --> Method: POST
+DEBUG - 2025-12-02 14:03:04 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:03:04 --> POST request detected
+DEBUG - 2025-12-02 14:03:04 --> POST data: Array
+(
+    [username] => rikisetiyopambudi
+    [password] => rikisetiyopambudi
+)
+
+DEBUG - 2025-12-02 14:03:04 --> Login attempt - Username: 'rikisetiyopambudi', Password: 'rikisetiyopambudi'
+DEBUG - 2025-12-02 14:03:04 --> All users in DB: 4
+DEBUG - 2025-12-02 14:03:04 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-02 14:03:04 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-02 14:03:04 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-02 14:03:04 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-02 14:03:04 --> User not found or inactive: rikisetiyopambudi
+DEBUG - 2025-12-02 14:03:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:03:04 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:03:04 --> Method: GET
+DEBUG - 2025-12-02 14:03:04 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:03:04 --> Displaying login form
+DEBUG - 2025-12-02 14:03:04 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:05:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:05:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:05:50 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:05:50 --> Method: GET
+DEBUG - 2025-12-02 14:05:50 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:05:50 --> Displaying login form
+DEBUG - 2025-12-02 14:05:50 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:06:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:06:00 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:06:00 --> Method: POST
+DEBUG - 2025-12-02 14:06:00 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:06:00 --> POST request detected
+DEBUG - 2025-12-02 14:06:00 --> POST data: Array
+(
+    [username] => rikisetiyopambudi
+    [password] => rikisetiyopambudi
+)
+
+DEBUG - 2025-12-02 14:06:00 --> Login attempt - Username: 'rikisetiyopambudi', Password: 'rikisetiyopambudi'
+DEBUG - 2025-12-02 14:06:00 --> All users in DB: 4
+DEBUG - 2025-12-02 14:06:00 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-02 14:06:00 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-02 14:06:00 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-02 14:06:00 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-02 14:06:00 --> User not found or inactive: rikisetiyopambudi
+DEBUG - 2025-12-02 14:06:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:06:01 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:06:01 --> Method: GET
+DEBUG - 2025-12-02 14:06:01 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:06:01 --> Displaying login form
+DEBUG - 2025-12-02 14:06:01 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:06:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:06:15 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:06:15 --> Method: POST
+DEBUG - 2025-12-02 14:06:15 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:06:15 --> POST request detected
+DEBUG - 2025-12-02 14:06:15 --> POST data: Array
+(
+    [username] => rikisetiyopambudi
+    [password] => rikisetiyopambudi
+)
+
+DEBUG - 2025-12-02 14:06:15 --> Login attempt - Username: 'rikisetiyopambudi', Password: 'rikisetiyopambudi'
+DEBUG - 2025-12-02 14:06:15 --> All users in DB: 4
+DEBUG - 2025-12-02 14:06:15 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-02 14:06:15 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-02 14:06:15 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-02 14:06:15 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-02 14:06:15 --> User not found or inactive: rikisetiyopambudi
+DEBUG - 2025-12-02 14:06:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:06:16 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:06:16 --> Method: GET
+DEBUG - 2025-12-02 14:06:16 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:06:16 --> Displaying login form
+DEBUG - 2025-12-02 14:06:16 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:07:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:07:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:07:38 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:07:38 --> Method: GET
+DEBUG - 2025-12-02 14:07:38 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-02 14:07:38 --> Displaying login form
+DEBUG - 2025-12-02 14:07:38 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:13:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:13:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:14:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:14:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:14:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:14:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:15:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:15:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:15:34 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:15:34 --> Method: GET
+DEBUG - 2025-12-02 14:15:34 --> URL: http://localhost:8081/index.php/login
+DEBUG - 2025-12-02 14:15:34 --> Displaying login form
+DEBUG - 2025-12-02 14:15:34 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:15:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:15:49 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:15:49 --> Method: POST
+DEBUG - 2025-12-02 14:15:49 --> URL: http://localhost:8081/index.php/login
+DEBUG - 2025-12-02 14:15:49 --> POST request detected
+DEBUG - 2025-12-02 14:15:49 --> POST data: Array
+(
+    [username] => Rizky Septa Renaldy
+    [password] => Rizky Septa Renaldy
+)
+
+DEBUG - 2025-12-02 14:15:49 --> Login attempt - Username: 'Rizky Septa Renaldy', Password: 'Rizky Septa Renaldy'
+DEBUG - 2025-12-02 14:15:49 --> All users in DB: 4
+DEBUG - 2025-12-02 14:15:49 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-02 14:15:49 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-02 14:15:49 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-02 14:15:49 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-02 14:15:49 --> User not found or inactive: Rizky Septa Renaldy
+DEBUG - 2025-12-02 14:15:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:15:49 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:15:49 --> Method: GET
+DEBUG - 2025-12-02 14:15:49 --> URL: http://localhost:8081/index.php/login
+DEBUG - 2025-12-02 14:15:49 --> Displaying login form
+DEBUG - 2025-12-02 14:15:49 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:15:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:15:59 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:15:59 --> Method: POST
+DEBUG - 2025-12-02 14:15:59 --> URL: http://localhost:8081/index.php/login
+DEBUG - 2025-12-02 14:15:59 --> POST request detected
+DEBUG - 2025-12-02 14:15:59 --> POST data: Array
+(
+    [username] => RizkySeptaRenaldy
+    [password] => RizkySeptaRenaldy
+)
+
+DEBUG - 2025-12-02 14:15:59 --> Login attempt - Username: 'RizkySeptaRenaldy', Password: 'RizkySeptaRenaldy'
+DEBUG - 2025-12-02 14:15:59 --> All users in DB: 4
+DEBUG - 2025-12-02 14:15:59 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-02 14:15:59 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-02 14:15:59 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-02 14:15:59 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-02 14:15:59 --> User found: RizkySeptaRenaldy
+DEBUG - 2025-12-02 14:15:59 --> Password hash in DB: $2y$10$vaQ9MV.QjF04EBhV/2boEuqufdIEjX5jgn15GMX4PW6eqK2rwXTzC
+DEBUG - 2025-12-02 14:15:59 --> Password verification: SUCCESS
+DEBUG - 2025-12-02 14:15:59 --> Session set successfully: Array
+(
+    [user_id] => 22
+    [username] => RizkySeptaRenaldy
+    [role] => admin
+    [nama_lengkap] => RizkySeptaRenaldy
+    [logged_in] => 1
+)
+
+DEBUG - 2025-12-02 14:15:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:16:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:16:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:16:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:16:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:16:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:16:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:16:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:16:28 --> MESIN CREATE START - Method: GET
+DEBUG - 2025-12-02 14:16:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:16:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:16:36 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-12-02 14:17:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:17:26 --> BATCH CREATE START - Method: POST
+DEBUG - 2025-12-02 14:17:26 --> BATCH CREATE - POST data: Array
+(
+    [kode_batch] => 06K5
+    [nama_produk] => Adem Sari Sparkling
+    [mesin_id] => Array
+        (
+            [0] => 3
+        )
+
+    [target_produksi] => 15000
+    [tanggal_mulai] => 2025-12-02
+    [tanggal_selesai] => 2025-12-03
+    [status] => running
+)
+
+DEBUG - 2025-12-02 14:17:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:17:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:17:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:18:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:18:51 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-12-02 14:19:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:19:59 --> BATCH CREATE START - Method: POST
+DEBUG - 2025-12-02 14:19:59 --> BATCH CREATE - POST data: Array
+(
+    [kode_batch] => 07K5
+    [nama_produk] => Intisari
+    [mesin_id] => Array
+        (
+            [0] => 4
+        )
+
+    [target_produksi] => 6500000
+    [tanggal_mulai] => 2025-12-05
+    [tanggal_selesai] => 2025-12-06
+    [status] => completed
+)
+
+DEBUG - 2025-12-02 14:19:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:25:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:25:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:25:45 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:25:45 --> Method: GET
+DEBUG - 2025-12-02 14:25:45 --> URL: http://localhost:8081/index.php/login
+DEBUG - 2025-12-02 14:25:45 --> Displaying login form
+DEBUG - 2025-12-02 14:25:45 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-02 14:30:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-02 14:30:10 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-02 14:30:10 --> Method: POST
+DEBUG - 2025-12-02 14:30:10 --> URL: http://localhost:8081/index.php/login
+DEBUG - 2025-12-02 14:30:10 --> POST request detected
+DEBUG - 2025-12-02 14:30:10 --> POST data: Array
+(
+    [username] => RizkySeptaRenaldy
+    [password] => RizkySeptaRenaldy
+)
+
+DEBUG - 2025-12-02 14:30:10 --> Login attempt - Username: 'RizkySeptaRenaldy', Password: 'RizkySeptaRenaldy'
+DEBUG - 2025-12-02 14:30:10 --> All users in DB: 4
+DEBUG - 2025-12-02 14:30:10 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-02 14:30:10 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-02 14:30:10 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-02 14:30:10 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-02 14:30:10 --> User found: RizkySeptaRenaldy
+DEBUG - 2025-12-02 14:30:10 --> Password hash in DB: $2y$10$vaQ9MV.QjF04EBhV/2boEuqufdIEjX5jgn15GMX4PW6eqK2rwXTzC
+DEBUG - 2025-12-02 14:30:10 --> Password verification: SUCCESS
+DEBUG - 2025-12-02 14:30:10 --> Session set successfully: Array
+(
+    [user_id] => 22
+    [username] => RizkySeptaRenaldy
+    [role] => admin
+    [nama_lengkap] => RizkySeptaRenaldy
+    [logged_in] => 1
+)
+
+DEBUG - 2025-12-02 14:30:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

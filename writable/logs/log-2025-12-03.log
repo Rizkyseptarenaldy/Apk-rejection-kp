@@ -1,0 +1,189 @@
+DEBUG - 2025-12-03 15:50:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:51:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:51:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:51:31 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-03 15:51:31 --> Method: GET
+DEBUG - 2025-12-03 15:51:31 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-03 15:51:31 --> Displaying login form
+DEBUG - 2025-12-03 15:51:31 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-03 15:51:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 15:51:57 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-03 15:51:57 --> Method: POST
+DEBUG - 2025-12-03 15:51:57 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-03 15:51:57 --> POST request detected
+DEBUG - 2025-12-03 15:51:57 --> POST data: Array
+(
+    [username] => RizkySeptaRenaldy
+    [password] => RizkySeptaRenaldy
+)
+
+DEBUG - 2025-12-03 15:51:57 --> Login attempt - Username: 'RizkySeptaRenaldy', Password: 'RizkySeptaRenaldy'
+DEBUG - 2025-12-03 15:51:57 --> All users in DB: 4
+DEBUG - 2025-12-03 15:51:57 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-03 15:51:57 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-03 15:51:57 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-03 15:51:57 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-03 15:51:57 --> User found: RizkySeptaRenaldy
+DEBUG - 2025-12-03 15:51:57 --> Password hash in DB: $2y$10$vaQ9MV.QjF04EBhV/2boEuqufdIEjX5jgn15GMX4PW6eqK2rwXTzC
+DEBUG - 2025-12-03 15:51:57 --> Password verification: SUCCESS
+DEBUG - 2025-12-03 15:51:57 --> Session set successfully: Array
+(
+    [user_id] => 22
+    [username] => RizkySeptaRenaldy
+    [role] => admin
+    [nama_lengkap] => RizkySeptaRenaldy
+    [logged_in] => 1
+)
+
+DEBUG - 2025-12-03 15:51:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-12-03 15:52:03 --> mysqli_sql_exception: MySQL server has gone away in C:\xampp\htdocs\system-rejection\kp-system-rejection\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(*)...', 0)
+#1 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*)...')
+#2 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*)...')
+#3 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\Database\BaseBuilder.php(1678): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*)...', NULL, false)
+#4 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\Model.php(925): CodeIgniter\Database\BaseBuilder->countAll()
+#5 C:\xampp\htdocs\system-rejection\kp-system-rejection\app\Controllers\Dashboard.php(23): CodeIgniter\Model->__call('countAll', Array)
+#6 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\CodeIgniter.php(933): App\Controllers\Dashboard->index()
+#7 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+#8 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\system-rejection\kp-system-rejection\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\xampp\htdocs\system-rejection\kp-system-rejection\system\rewrite.php(44): require_once('C:\\xampp\\htdocs...')
+#13 {main}
+CRITICAL - 2025-12-03 15:52:03 --> CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+[Method: GET, Route: dashboard]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1678): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows` FROM `batches`', null, false)
+ 2 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->countAll()
+ 3 APPPATH\Controllers\Dashboard.php(23): CodeIgniter\Model->__call('countAll', [])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Dashboard->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\system-rejection\\kp-system-rejection\\public\\index.php')
+CRITICAL - 2025-12-03 15:52:03 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows` FROM `batches`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows` FROM `batches`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1678): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows` FROM `batches`', null, false)
+ 4 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->countAll()
+ 5 APPPATH\Controllers\Dashboard.php(23): CodeIgniter\Model->__call('countAll', [])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Dashboard->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\system-rejection\\kp-system-rejection\\public\\index.php')
+CRITICAL - 2025-12-03 15:52:03 --> [Caused by] mysqli_sql_exception: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT COUNT(*) AS `numrows` FROM `batches`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT COUNT(*) AS `numrows` FROM `batches`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT COUNT(*) AS `numrows` FROM `batches`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1678): CodeIgniter\Database\BaseConnection->query('SELECT COUNT(*) AS `numrows` FROM `batches`', null, false)
+ 5 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->countAll()
+ 6 APPPATH\Controllers\Dashboard.php(23): CodeIgniter\Model->__call('countAll', [])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Dashboard->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Dashboard))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\system-rejection\\kp-system-rejection\\public\\index.php')
+DEBUG - 2025-12-03 16:08:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:08:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:10:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:10:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:10:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:10:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:04 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-03 16:11:04 --> Method: GET
+DEBUG - 2025-12-03 16:11:04 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-03 16:11:04 --> Displaying login form
+DEBUG - 2025-12-03 16:11:04 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-03 16:11:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:16 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-03 16:11:16 --> Method: POST
+DEBUG - 2025-12-03 16:11:16 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-03 16:11:16 --> POST request detected
+DEBUG - 2025-12-03 16:11:16 --> POST data: Array
+(
+    [username] => RizkySeptaRenaldy
+    [password] => RizkySeptaRenaldy
+)
+
+DEBUG - 2025-12-03 16:11:16 --> Login attempt - Username: 'RizkySeptaRenaldy', Password: 'RizkySeptaRenaldy'
+DEBUG - 2025-12-03 16:11:16 --> All users in DB: 4
+DEBUG - 2025-12-03 16:11:16 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-03 16:11:16 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-03 16:11:16 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-03 16:11:16 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-03 16:11:16 --> User found: RizkySeptaRenaldy
+DEBUG - 2025-12-03 16:11:16 --> Password hash in DB: $2y$10$vaQ9MV.QjF04EBhV/2boEuqufdIEjX5jgn15GMX4PW6eqK2rwXTzC
+DEBUG - 2025-12-03 16:11:16 --> Password verification: SUCCESS
+DEBUG - 2025-12-03 16:11:16 --> Session set successfully: Array
+(
+    [user_id] => 22
+    [username] => RizkySeptaRenaldy
+    [role] => admin
+    [nama_lengkap] => RizkySeptaRenaldy
+    [logged_in] => 1
+)
+
+DEBUG - 2025-12-03 16:11:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:11:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:12:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:46:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:46:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:46:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 16:46:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 17:02:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 17:02:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 17:02:19 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-03 17:02:19 --> Method: GET
+DEBUG - 2025-12-03 17:02:19 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-03 17:02:19 --> Displaying login form
+DEBUG - 2025-12-03 17:02:19 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-03 17:03:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-03 17:03:47 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-03 17:03:47 --> Method: POST
+DEBUG - 2025-12-03 17:03:47 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-03 17:03:47 --> POST request detected
+DEBUG - 2025-12-03 17:03:47 --> POST data: Array
+(
+    [username] => RizkySeptaRenaldy
+    [password] => RizkySeptaRenaldy
+)
+
+DEBUG - 2025-12-03 17:03:47 --> Login attempt - Username: 'RizkySeptaRenaldy', Password: 'RizkySeptaRenaldy'
+DEBUG - 2025-12-03 17:03:47 --> All users in DB: 4
+DEBUG - 2025-12-03 17:03:47 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-03 17:03:47 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-03 17:03:47 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-03 17:03:47 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-03 17:03:47 --> User found: RizkySeptaRenaldy
+DEBUG - 2025-12-03 17:03:47 --> Password hash in DB: $2y$10$vaQ9MV.QjF04EBhV/2boEuqufdIEjX5jgn15GMX4PW6eqK2rwXTzC
+DEBUG - 2025-12-03 17:03:48 --> Password verification: SUCCESS
+DEBUG - 2025-12-03 17:03:48 --> Session set successfully: Array
+(
+    [user_id] => 22
+    [username] => RizkySeptaRenaldy
+    [role] => admin
+    [nama_lengkap] => RizkySeptaRenaldy
+    [logged_in] => 1
+)
+
+DEBUG - 2025-12-03 17:03:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

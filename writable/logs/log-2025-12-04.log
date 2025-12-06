@@ -1,0 +1,499 @@
+DEBUG - 2025-12-04 16:54:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:54:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:54:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:54:53 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-04 16:54:53 --> Method: GET
+DEBUG - 2025-12-04 16:54:53 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-04 16:54:53 --> Displaying login form
+DEBUG - 2025-12-04 16:54:53 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-04 16:55:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:55:09 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-04 16:55:09 --> Method: POST
+DEBUG - 2025-12-04 16:55:09 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-04 16:55:09 --> POST request detected
+DEBUG - 2025-12-04 16:55:09 --> POST data: Array
+(
+    [username] => RizkySeptaRenaldy
+    [password] => 12345
+)
+
+DEBUG - 2025-12-04 16:55:09 --> Login attempt - Username: 'RizkySeptaRenaldy', Password: '12345'
+DEBUG - 2025-12-04 16:55:10 --> All users in DB: 4
+DEBUG - 2025-12-04 16:55:10 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-04 16:55:10 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-04 16:55:10 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-04 16:55:10 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-04 16:55:10 --> User found: RizkySeptaRenaldy
+DEBUG - 2025-12-04 16:55:10 --> Password hash in DB: $2y$10$vaQ9MV.QjF04EBhV/2boEuqufdIEjX5jgn15GMX4PW6eqK2rwXTzC
+DEBUG - 2025-12-04 16:55:10 --> Password verification: FAILED
+DEBUG - 2025-12-04 16:55:10 --> Password verification failed
+DEBUG - 2025-12-04 16:55:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:55:10 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-04 16:55:10 --> Method: GET
+DEBUG - 2025-12-04 16:55:10 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-04 16:55:10 --> Displaying login form
+DEBUG - 2025-12-04 16:55:10 --> === AUTH LOGIN END ===
+DEBUG - 2025-12-04 16:55:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:55:20 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-04 16:55:20 --> Method: POST
+DEBUG - 2025-12-04 16:55:20 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-04 16:55:20 --> POST request detected
+DEBUG - 2025-12-04 16:55:20 --> POST data: Array
+(
+    [username] => RizkySeptaRenaldy
+    [password] => RizkySeptaRenaldy
+)
+
+DEBUG - 2025-12-04 16:55:20 --> Login attempt - Username: 'RizkySeptaRenaldy', Password: 'RizkySeptaRenaldy'
+DEBUG - 2025-12-04 16:55:20 --> All users in DB: 4
+DEBUG - 2025-12-04 16:55:20 --> User: RizkySeptaRenaldy (active: 1)
+DEBUG - 2025-12-04 16:55:20 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-12-04 16:55:20 --> User: rikimanager (active: 1)
+DEBUG - 2025-12-04 16:55:20 --> User: rikiqa (active: 1)
+DEBUG - 2025-12-04 16:55:20 --> User found: RizkySeptaRenaldy
+DEBUG - 2025-12-04 16:55:20 --> Password hash in DB: $2y$10$vaQ9MV.QjF04EBhV/2boEuqufdIEjX5jgn15GMX4PW6eqK2rwXTzC
+DEBUG - 2025-12-04 16:55:20 --> Password verification: SUCCESS
+DEBUG - 2025-12-04 16:55:20 --> Session set successfully: Array
+(
+    [user_id] => 22
+    [username] => RizkySeptaRenaldy
+    [role] => admin
+    [nama_lengkap] => RizkySeptaRenaldy
+    [logged_in] => 1
+)
+
+DEBUG - 2025-12-04 16:55:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:55:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:55:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:55:46 --> EDIT USER START - Method: GET - ID: 22
+DEBUG - 2025-12-04 16:55:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:56:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:56:11 --> EDIT USER START - Method: GET - ID: 23
+DEBUG - 2025-12-04 16:56:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:56:43 --> EDIT USER START - Method: POST - ID: 23
+DEBUG - 2025-12-04 16:56:43 --> EDIT USER - POST data: Array
+(
+    [csrf_test_name] => 5bfb849b87c7121507c54e35861965c0
+    [username] => Operator Produksi
+    [nama_lengkap] => Operator Produksi
+    [email] => operatorproduksi@gmail.com
+    [role] => staff_produksi
+    [password] => 
+    [is_active] => 1
+)
+
+DEBUG - 2025-12-04 16:56:43 --> EDIT USER - Data to update: Array
+(
+    [username] => Operator Produksi
+    [role] => staff_produksi
+    [nama_lengkap] => Operator Produksi
+    [email] => operatorproduksi@gmail.com
+    [is_active] => 1
+)
+
+DEBUG - 2025-12-04 16:56:43 --> EDIT USER - Success
+DEBUG - 2025-12-04 16:56:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:56:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:56:56 --> EDIT USER START - Method: GET - ID: 24
+DEBUG - 2025-12-04 16:57:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:57:36 --> EDIT USER START - Method: POST - ID: 24
+DEBUG - 2025-12-04 16:57:36 --> EDIT USER - POST data: Array
+(
+    [csrf_test_name] => 5bfb849b87c7121507c54e35861965c0
+    [username] => Departement Head
+    [nama_lengkap] => Departement Head
+    [email] => departementhead@gmail.com
+    [role] => manager_produksi
+    [password] => 
+    [is_active] => 1
+)
+
+DEBUG - 2025-12-04 16:57:36 --> EDIT USER - Data to update: Array
+(
+    [username] => Departement Head
+    [role] => manager_produksi
+    [nama_lengkap] => Departement Head
+    [email] => departementhead@gmail.com
+    [is_active] => 1
+)
+
+DEBUG - 2025-12-04 16:57:36 --> EDIT USER - Success
+DEBUG - 2025-12-04 16:57:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:57:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:57:47 --> EDIT USER START - Method: GET - ID: 25
+DEBUG - 2025-12-04 16:58:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:58:29 --> EDIT USER START - Method: POST - ID: 25
+DEBUG - 2025-12-04 16:58:29 --> EDIT USER - POST data: Array
+(
+    [csrf_test_name] => 5bfb849b87c7121507c54e35861965c0
+    [username] => Quality Assurance
+    [nama_lengkap] => Quality Assurance
+    [email] => QualityAssurance@gmail.com
+    [role] => qa
+    [password] => 
+    [is_active] => 1
+)
+
+DEBUG - 2025-12-04 16:58:29 --> EDIT USER - Data to update: Array
+(
+    [username] => Quality Assurance
+    [role] => qa
+    [nama_lengkap] => Quality Assurance
+    [email] => QualityAssurance@gmail.com
+    [is_active] => 1
+)
+
+DEBUG - 2025-12-04 16:58:29 --> EDIT USER - Success
+DEBUG - 2025-12-04 16:58:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:58:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:58:32 --> EDIT USER START - Method: GET - ID: 25
+DEBUG - 2025-12-04 16:58:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:58:41 --> EDIT USER START - Method: POST - ID: 25
+DEBUG - 2025-12-04 16:58:41 --> EDIT USER - POST data: Array
+(
+    [csrf_test_name] => 5bfb849b87c7121507c54e35861965c0
+    [username] => Quality Assurance
+    [nama_lengkap] => Quality Assurance
+    [email] => QualityAssurance@gmail.com
+    [role] => qa
+    [password] => 
+    [is_active] => 1
+)
+
+DEBUG - 2025-12-04 16:58:41 --> EDIT USER - Data to update: Array
+(
+    [username] => Quality Assurance
+    [role] => qa
+    [nama_lengkap] => Quality Assurance
+    [email] => QualityAssurance@gmail.com
+    [is_active] => 1
+)
+
+DEBUG - 2025-12-04 16:58:41 --> EDIT USER - Validation errors: Array
+(
+    [username] => Username sudah digunakan
+)
+
+DEBUG - 2025-12-04 16:58:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:58:41 --> EDIT USER START - Method: GET - ID: 25
+DEBUG - 2025-12-04 16:58:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:58:50 --> EDIT USER START - Method: POST - ID: 25
+DEBUG - 2025-12-04 16:58:50 --> EDIT USER - POST data: Array
+(
+    [csrf_test_name] => 5bfb849b87c7121507c54e35861965c0
+    [username] => Quality Assurance
+    [nama_lengkap] => Quality Assurance
+    [email] => QualityAssurance@gmail.com
+    [role] => qa
+    [password] => 
+    [is_active] => 1
+)
+
+DEBUG - 2025-12-04 16:58:50 --> EDIT USER - Data to update: Array
+(
+    [username] => Quality Assurance
+    [role] => qa
+    [nama_lengkap] => Quality Assurance
+    [email] => QualityAssurance@gmail.com
+    [is_active] => 1
+)
+
+DEBUG - 2025-12-04 16:58:50 --> EDIT USER - Validation errors: Array
+(
+    [username] => Username sudah digunakan
+)
+
+DEBUG - 2025-12-04 16:58:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:58:50 --> EDIT USER START - Method: GET - ID: 25
+DEBUG - 2025-12-04 16:58:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:59:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:59:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:59:16 --> MESIN EDIT START - Method: GET
+DEBUG - 2025-12-04 16:59:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 16:59:37 --> MESIN EDIT START - Method: POST
+DEBUG - 2025-12-04 16:59:37 --> MESIN EDIT - POST data: Array
+(
+    [kode_mesin] => MS-230
+    [nama_mesin] => Casser
+    [lokasi] => Packing
+    [kapasitas_produksi] => 11
+    [status] => active
+)
+
+DEBUG - 2025-12-04 16:59:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:00:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:00:32 --> MESIN EDIT START - Method: GET
+DEBUG - 2025-12-04 17:00:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:00:44 --> MESIN EDIT START - Method: POST
+DEBUG - 2025-12-04 17:00:44 --> MESIN EDIT - POST data: Array
+(
+    [kode_mesin] => MS-230
+    [nama_mesin] => Casser
+    [lokasi] => Packing
+    [kapasitas_produksi] => 562500
+    [status] => active
+)
+
+DEBUG - 2025-12-04 17:00:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:00:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:00:53 --> MESIN EDIT START - Method: GET
+DEBUG - 2025-12-04 17:01:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:01:03 --> MESIN EDIT START - Method: POST
+DEBUG - 2025-12-04 17:01:03 --> MESIN EDIT - POST data: Array
+(
+    [kode_mesin] => MS-230
+    [nama_mesin] => Casser
+    [lokasi] => Packing
+    [kapasitas_produksi] => 562.500
+    [status] => active
+)
+
+DEBUG - 2025-12-04 17:01:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:01:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:01:15 --> MESIN EDIT START - Method: GET
+DEBUG - 2025-12-04 17:01:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:01:21 --> MESIN EDIT START - Method: POST
+DEBUG - 2025-12-04 17:01:21 --> MESIN EDIT - POST data: Array
+(
+    [kode_mesin] => MS-230
+    [nama_mesin] => Casser
+    [lokasi] => Packing
+    [kapasitas_produksi] => 562.5000
+    [status] => active
+)
+
+DEBUG - 2025-12-04 17:01:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:01:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:01:41 --> MESIN EDIT START - Method: GET
+DEBUG - 2025-12-04 17:01:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:01:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:01:50 --> MESIN EDIT START - Method: GET
+DEBUG - 2025-12-04 17:02:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:02:51 --> MESIN EDIT START - Method: POST
+DEBUG - 2025-12-04 17:02:51 --> MESIN EDIT - POST data: Array
+(
+    [kode_mesin] => MS-232
+    [nama_mesin] => Palletizer
+    [lokasi] => Packing
+    [kapasitas_produksi] => 6875000
+    [status] => active
+)
+
+DEBUG - 2025-12-04 17:02:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:02:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:02:54 --> MESIN EDIT START - Method: GET
+DEBUG - 2025-12-04 17:03:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:03:02 --> MESIN EDIT START - Method: POST
+DEBUG - 2025-12-04 17:03:02 --> MESIN EDIT - POST data: Array
+(
+    [kode_mesin] => MS-232
+    [nama_mesin] => Palletizer
+    [lokasi] => Packing
+    [kapasitas_produksi] => 687.500
+    [status] => active
+)
+
+DEBUG - 2025-12-04 17:03:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:03:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:03:09 --> MESIN EDIT START - Method: GET
+DEBUG - 2025-12-04 17:03:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:03:59 --> MESIN EDIT START - Method: POST
+DEBUG - 2025-12-04 17:03:59 --> MESIN EDIT - POST data: Array
+(
+    [kode_mesin] => MS-233
+    [nama_mesin] => CPD
+    [lokasi] => Packing
+    [kapasitas_produksi] => 687.500
+    [status] => active
+)
+
+DEBUG - 2025-12-04 17:03:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:04:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:04:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:04:42 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-12-04 17:06:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:06:11 --> BATCH EDIT START - Method: POST
+DEBUG - 2025-12-04 17:06:11 --> BATCH EDIT - POST data: Array
+(
+    [csrf_test_name] => 5bfb849b87c7121507c54e35861965c0
+    [kode_batch] => 01L5
+    [nama_produk] => Adem Sari Herbal Lemon
+    [mesin_id] => Array
+        (
+            [0] => 3
+            [1] => 4
+            [2] => 5
+        )
+
+    [target_produksi] => 687500
+    [tanggal_mulai] => 2025-12-01
+    [tanggal_selesai] => 2025-12-02
+    [status] => completed
+)
+
+DEBUG - 2025-12-04 17:06:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:06:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:06:30 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-12-04 17:06:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:07:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:07:00 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-12-04 17:07:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:07:41 --> BATCH EDIT START - Method: POST
+DEBUG - 2025-12-04 17:07:41 --> BATCH EDIT - POST data: Array
+(
+    [csrf_test_name] => 5bfb849b87c7121507c54e35861965c0
+    [kode_batch] => 02L5
+    [nama_produk] => Adem Sari Herbal Tea
+    [mesin_id] => Array
+        (
+            [0] => 3
+            [1] => 4
+            [2] => 5
+        )
+
+    [target_produksi] => 587500
+    [tanggal_mulai] => 2025-12-03
+    [tanggal_selesai] => 2025-12-04
+    [status] => completed
+)
+
+DEBUG - 2025-12-04 17:07:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:08:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:08:12 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-12-04 17:09:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:09:11 --> BATCH EDIT START - Method: POST
+DEBUG - 2025-12-04 17:09:11 --> BATCH EDIT - POST data: Array
+(
+    [csrf_test_name] => 5bfb849b87c7121507c54e35861965c0
+    [kode_batch] => 03L5
+    [nama_produk] => Adem Sari Herbal Lemon
+    [mesin_id] => Array
+        (
+            [0] => 3
+            [1] => 4
+            [2] => 5
+        )
+
+    [target_produksi] => 687500
+    [tanggal_mulai] => 2025-12-05
+    [tanggal_selesai] => 2025-12-06
+    [status] => running
+)
+
+DEBUG - 2025-12-04 17:09:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:09:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:09:40 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-12-04 17:09:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:09:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:09:56 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-12-04 17:10:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:10:39 --> BATCH EDIT START - Method: POST
+DEBUG - 2025-12-04 17:10:39 --> BATCH EDIT - POST data: Array
+(
+    [csrf_test_name] => 5bfb849b87c7121507c54e35861965c0
+    [kode_batch] => 04L5
+    [nama_produk] => Adem Sari Lemon
+    [mesin_id] => Array
+        (
+            [0] => 3
+            [1] => 4
+            [2] => 5
+        )
+
+    [target_produksi] => 587500
+    [tanggal_mulai] => 2025-12-05
+    [tanggal_selesai] => 2025-12-06
+    [status] => planning
+)
+
+DEBUG - 2025-12-04 17:10:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:10:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:10:50 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-12-04 17:11:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:11:33 --> BATCH EDIT START - Method: POST
+DEBUG - 2025-12-04 17:11:33 --> BATCH EDIT - POST data: Array
+(
+    [csrf_test_name] => 5bfb849b87c7121507c54e35861965c0
+    [kode_batch] => 05L5
+    [nama_produk] => Adem Sari Herbal Tea
+    [mesin_id] => Array
+        (
+            [0] => 3
+            [1] => 4
+            [2] => 5
+        )
+
+    [target_produksi] => 687500
+    [tanggal_mulai] => 2025-12-08
+    [tanggal_selesai] => 2025-12-09
+    [status] => planning
+)
+
+DEBUG - 2025-12-04 17:11:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:11:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:11:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:12:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:12:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:12:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:12:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:12:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:13:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:13:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:13:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:13:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:14:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:14:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:14:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:15:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:15:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:15:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:15:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:15:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:15:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:15:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:16:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:16:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:16:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:16:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:16:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:17:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:17:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:17:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:17:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:17:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:17:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:17:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:17:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:17:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:18:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:18:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:18:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:18:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:18:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:18:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:18:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:18:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:18:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:19:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:19:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:19:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:19:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:19:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:19:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:20:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:20:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:20:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:20:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:20:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:20:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:20:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:20:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:21:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:21:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-12-04 17:21:21 --> === AUTH LOGIN START ===
+DEBUG - 2025-12-04 17:21:21 --> Method: GET
+DEBUG - 2025-12-04 17:21:21 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-12-04 17:21:21 --> Displaying login form
+DEBUG - 2025-12-04 17:21:21 --> === AUTH LOGIN END ===

@@ -1,0 +1,816 @@
+DEBUG - 2025-11-29 19:02:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:02:20 --> CREATE USER START - Method: GET
+DEBUG - 2025-11-29 19:02:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:02:29 --> CREATE USER START - Method: POST
+DEBUG - 2025-11-29 19:02:29 --> CREATE USER - POST data: Array
+(
+    [csrf_test_name] => 37d9c60a3f03599e8ecd749385090509
+    [username] => rikisetiyopambudi
+    [password] => rikisetiyopambudi
+    [nama_lengkap] => rikisetiyopambudi
+    [email] => rikisetiyopambudi@gmail.com
+    [role] => admin
+    [is_active] => 1
+)
+
+DEBUG - 2025-11-29 19:02:29 --> CREATE USER - Data to save: Array
+(
+    [username] => rikisetiyopambudi
+    [password] => $2y$10$cCsFbzS14W6wIr72nH1pz.B80aqEGIEPGwStXv3CB2pMu7IeumXvy
+    [role] => admin
+    [nama_lengkap] => rikisetiyopambudi
+    [email] => rikisetiyopambudi@gmail.com
+    [is_active] => 1
+)
+
+DEBUG - 2025-11-29 19:02:29 --> CREATE USER - Success
+DEBUG - 2025-11-29 19:02:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:02:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-29 19:02:39 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`batches`, CONSTRAINT `batches_ibfk_2` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`)) in D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php(327): mysqli->query('DELETE FROM `us...', 0)
+#1 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `us...')
+#2 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `us...')
+#3 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `us...', Array, false)
+#4 D:\Application\laragon\laragon\www\kp-system-rejection\system\Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 D:\Application\laragon\laragon\www\kp-system-rejection\system\BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 D:\Application\laragon\laragon\www\kp-system-rejection\app\Controllers\Users.php(154): CodeIgniter\BaseModel->delete(Array)
+#7 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(933): App\Controllers\Users->delete('15')
+#8 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Users))
+#9 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\Application\laragon\laragon\www\kp-system-rejection\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\Application\laragon\laragon\www\kp-system-rejection\system\rewrite.php(44): require_once('D:\\Application\\...')
+#14 {main}
+CRITICAL - 2025-11-29 19:02:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`batches`, CONSTRAINT `batches_ibfk_2` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`))
+[Method: GET, Route: users/delete/15]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `id` IN :id:', [...], false)
+ 2 SYSTEMPATH\Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+ 3 SYSTEMPATH\BaseModel.php(1152): CodeIgniter\Model->doDelete([...], false)
+ 4 APPPATH\Controllers\Users.php(154): CodeIgniter\BaseModel->delete([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Users->delete('15')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Users))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+CRITICAL - 2025-11-29 19:02:39 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`batches`, CONSTRAINT `batches_ibfk_2` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `users`
+WHERE `id` IN (\'15\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `users`
+WHERE `id` IN (\'15\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `id` IN :id:', [...], false)
+ 4 SYSTEMPATH\Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+ 5 SYSTEMPATH\BaseModel.php(1152): CodeIgniter\Model->doDelete([...], false)
+ 6 APPPATH\Controllers\Users.php(154): CodeIgniter\BaseModel->delete([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Users->delete('15')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Users))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+CRITICAL - 2025-11-29 19:02:39 --> [Caused by] mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`batches`, CONSTRAINT `batches_ibfk_2` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('DELETE FROM `users`
+WHERE `id` IN (\'15\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `users`
+WHERE `id` IN (\'15\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `users`
+WHERE `id` IN (\'15\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `users`
+WHERE `id` IN :id:', [...], false)
+ 5 SYSTEMPATH\Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+ 6 SYSTEMPATH\BaseModel.php(1152): CodeIgniter\Model->doDelete([...], false)
+ 7 APPPATH\Controllers\Users.php(154): CodeIgniter\BaseModel->delete([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Users->delete('15')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Users))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+DEBUG - 2025-11-29 19:03:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:08 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-11-29 19:03:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:14 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-11-29 19:03:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:39 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-11-29 19:03:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:44 --> BATCH EDIT START - Method: POST
+DEBUG - 2025-11-29 19:03:44 --> BATCH EDIT - POST data: Array
+(
+    [csrf_test_name] => 37d9c60a3f03599e8ecd749385090509
+    [kode_batch] => 123
+    [nama_produk] => terserah
+    [mesin_id] => 1
+    [target_produksi] => 400
+    [tanggal_mulai] => 2025-11-30
+    [tanggal_selesai] => 2025-12-01
+    [status] => planning
+)
+
+DEBUG - 2025-11-29 19:03:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:47 --> MESIN EDIT START - Method: GET
+DEBUG - 2025-11-29 19:03:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:03:57 --> MESIN CREATE START - Method: GET
+DEBUG - 2025-11-29 19:04:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:04:04 --> MESIN CREATE START - Method: POST
+DEBUG - 2025-11-29 19:04:04 --> MESIN CREATE - POST data: Array
+(
+    [kode_mesin] => ds
+    [nama_mesin] => dsds
+    [lokasi] => ds
+    [kapasitas_produksi] => 1000
+    [status] => active
+)
+
+DEBUG - 2025-11-29 19:04:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:04:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-29 19:04:07 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`batches`, CONSTRAINT `batches_ibfk_1` FOREIGN KEY (`mesin_id`) REFERENCES `mesin` (`id`)) in D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php(327): mysqli->query('DELETE FROM `me...', 0)
+#1 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `me...')
+#2 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `me...')
+#3 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `me...', Array, false)
+#4 D:\Application\laragon\laragon\www\kp-system-rejection\system\Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 D:\Application\laragon\laragon\www\kp-system-rejection\system\BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 D:\Application\laragon\laragon\www\kp-system-rejection\app\Controllers\Mesin.php(96): CodeIgniter\BaseModel->delete(Array)
+#7 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(933): App\Controllers\Mesin->delete('1')
+#8 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mesin))
+#9 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\Application\laragon\laragon\www\kp-system-rejection\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\Application\laragon\laragon\www\kp-system-rejection\system\rewrite.php(44): require_once('D:\\Application\\...')
+#14 {main}
+CRITICAL - 2025-11-29 19:04:07 --> CodeIgniter\Database\Exceptions\DatabaseException: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`batches`, CONSTRAINT `batches_ibfk_1` FOREIGN KEY (`mesin_id`) REFERENCES `mesin` (`id`))
+[Method: GET, Route: mesin/delete/1]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `mesin`
+WHERE `id` IN :id:', [...], false)
+ 2 SYSTEMPATH\Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+ 3 SYSTEMPATH\BaseModel.php(1152): CodeIgniter\Model->doDelete([...], false)
+ 4 APPPATH\Controllers\Mesin.php(96): CodeIgniter\BaseModel->delete([...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Mesin->delete('1')
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mesin))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+CRITICAL - 2025-11-29 19:04:07 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`batches`, CONSTRAINT `batches_ibfk_1` FOREIGN KEY (`mesin_id`) REFERENCES `mesin` (`id`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `mesin`
+WHERE `id` IN (\'1\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `mesin`
+WHERE `id` IN (\'1\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `mesin`
+WHERE `id` IN :id:', [...], false)
+ 4 SYSTEMPATH\Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+ 5 SYSTEMPATH\BaseModel.php(1152): CodeIgniter\Model->doDelete([...], false)
+ 6 APPPATH\Controllers\Mesin.php(96): CodeIgniter\BaseModel->delete([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Mesin->delete('1')
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mesin))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+CRITICAL - 2025-11-29 19:04:07 --> [Caused by] mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`batches`, CONSTRAINT `batches_ibfk_1` FOREIGN KEY (`mesin_id`) REFERENCES `mesin` (`id`))
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('DELETE FROM `mesin`
+WHERE `id` IN (\'1\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `mesin`
+WHERE `id` IN (\'1\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `mesin`
+WHERE `id` IN (\'1\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `mesin`
+WHERE `id` IN :id:', [...], false)
+ 5 SYSTEMPATH\Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+ 6 SYSTEMPATH\BaseModel.php(1152): CodeIgniter\Model->doDelete([...], false)
+ 7 APPPATH\Controllers\Mesin.php(96): CodeIgniter\BaseModel->delete([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Mesin->delete('1')
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Mesin))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+DEBUG - 2025-11-29 19:04:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:04:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:04:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:04:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:04:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:04:27 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-29 19:04:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:04:54 --> BATCH CREATE START - Method: POST
+DEBUG - 2025-11-29 19:04:54 --> BATCH CREATE - POST data: Array
+(
+    [kode_batch] => 123
+    [nama_produk] => 2000
+    [mesin_id] => 1
+    [target_produksi] => 2000
+    [tanggal_mulai] => 2025-09-22
+    [tanggal_selesai] => 2025-12-01
+    [status] => planning
+)
+
+DEBUG - 2025-11-29 19:04:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:04:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-29 19:05:09 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`batches`, CONSTRAINT `batches_ibfk_2` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`)) in D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php(327): mysqli->query('DELETE FROM `us...', 0)
+#1 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `us...')
+#2 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `us...')
+#3 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `us...', Array, false)
+#4 D:\Application\laragon\laragon\www\kp-system-rejection\system\Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 D:\Application\laragon\laragon\www\kp-system-rejection\system\BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 D:\Application\laragon\laragon\www\kp-system-rejection\app\Controllers\Users.php(155): CodeIgniter\BaseModel->delete(Array)
+#7 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(933): App\Controllers\Users->delete('15')
+#8 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Users))
+#9 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\Application\laragon\laragon\www\kp-system-rejection\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\Application\laragon\laragon\www\kp-system-rejection\system\rewrite.php(44): require_once('D:\\Application\\...')
+#14 {main}
+DEBUG - 2025-11-29 19:05:09 --> DELETE USER - FK Constraint error: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`batches`, CONSTRAINT `batches_ibfk_2` FOREIGN KEY (`created_by`) REFERENCES `users` (`id`))
+DEBUG - 2025-11-29 19:05:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:17 --> CREATE USER START - Method: GET
+DEBUG - 2025-11-29 19:05:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:23 --> REJECTION CREATE START - Method: GET
+DEBUG - 2025-11-29 19:05:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:36 --> REJECTION CREATE START - Method: POST
+DEBUG - 2025-11-29 19:05:36 --> REJECTION CREATE - POST data: Array
+(
+    [batch_id] => 2
+    [mesin_id] => 1
+    [shift] => shift_1
+    [tanggal_rejection] => 2025-11-29
+    [jam_rejection] => 19:05
+    [jenis_rejection] => cacat_produksi
+    [quantity] => 12
+    [deskripsi] => sdad
+)
+
+DEBUG - 2025-11-29 19:05:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:05:47 --> CREATE USER START - Method: GET
+DEBUG - 2025-11-29 19:06:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:10 --> CREATE USER START - Method: POST
+DEBUG - 2025-11-29 19:06:10 --> CREATE USER - POST data: Array
+(
+    [csrf_test_name] => 37d9c60a3f03599e8ecd749385090509
+    [username] => rikiproduksi
+    [password] => rikiproduksi
+    [nama_lengkap] => rikiproduksi
+    [email] => rikiproduksi@gmail.com
+    [role] => staff_produksi
+    [is_active] => 1
+)
+
+DEBUG - 2025-11-29 19:06:10 --> CREATE USER - Data to save: Array
+(
+    [username] => rikiproduksi
+    [password] => $2y$10$ikVbCNB.K8c2Xu6aSiUBPeP0r.Ly/DeAE3mJyvm3PcgHm2mq2vch2
+    [role] => staff_produksi
+    [nama_lengkap] => rikiproduksi
+    [email] => rikiproduksi@gmail.com
+    [is_active] => 1
+)
+
+DEBUG - 2025-11-29 19:06:10 --> CREATE USER - Success
+DEBUG - 2025-11-29 19:06:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:14 --> CREATE USER START - Method: GET
+DEBUG - 2025-11-29 19:06:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:32 --> CREATE USER START - Method: POST
+DEBUG - 2025-11-29 19:06:32 --> CREATE USER - POST data: Array
+(
+    [csrf_test_name] => 37d9c60a3f03599e8ecd749385090509
+    [username] => rikimanager
+    [password] => rikimanager
+    [nama_lengkap] => rikimanager
+    [email] => rikimanager@gmail.com
+    [role] => manager_produksi
+    [is_active] => 1
+)
+
+DEBUG - 2025-11-29 19:06:32 --> CREATE USER - Data to save: Array
+(
+    [username] => rikimanager
+    [password] => $2y$10$Ok5umVw48e.udcE7RxRyguqnV/g8uLlOC2NLw9rSjAls2sCkBi/1e
+    [role] => manager_produksi
+    [nama_lengkap] => rikimanager
+    [email] => rikimanager@gmail.com
+    [is_active] => 1
+)
+
+DEBUG - 2025-11-29 19:06:32 --> CREATE USER - Success
+DEBUG - 2025-11-29 19:06:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:34 --> CREATE USER START - Method: GET
+DEBUG - 2025-11-29 19:06:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:48 --> CREATE USER START - Method: POST
+DEBUG - 2025-11-29 19:06:48 --> CREATE USER - POST data: Array
+(
+    [csrf_test_name] => 37d9c60a3f03599e8ecd749385090509
+    [username] => rikiqa
+    [password] => rikiqa
+    [nama_lengkap] => rikiqa
+    [email] => rikiqa@gmail.com
+    [role] => qa
+    [is_active] => 1
+)
+
+DEBUG - 2025-11-29 19:06:48 --> CREATE USER - Data to save: Array
+(
+    [username] => rikiqa
+    [password] => $2y$10$o3mykfGetOmADVM/LOGG1.TQTwu1wD240/ZC53QfjS2pIuFl4/mPG
+    [role] => qa
+    [nama_lengkap] => rikiqa
+    [email] => rikiqa@gmail.com
+    [is_active] => 1
+)
+
+DEBUG - 2025-11-29 19:06:48 --> CREATE USER - Success
+DEBUG - 2025-11-29 19:06:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:52 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-29 19:06:52 --> Method: GET
+DEBUG - 2025-11-29 19:06:52 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-29 19:06:52 --> Displaying login form
+DEBUG - 2025-11-29 19:06:52 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-29 19:06:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:57 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-29 19:06:57 --> Method: POST
+DEBUG - 2025-11-29 19:06:57 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-29 19:06:57 --> POST request detected
+DEBUG - 2025-11-29 19:06:57 --> POST data: Array
+(
+    [username] => rikiqa
+    [password] => rikiqa
+)
+
+DEBUG - 2025-11-29 19:06:57 --> Login attempt - Username: 'rikiqa', Password: 'rikiqa'
+DEBUG - 2025-11-29 19:06:57 --> All users in DB: 5
+DEBUG - 2025-11-29 19:06:57 --> User: admin (active: 1)
+DEBUG - 2025-11-29 19:06:57 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-29 19:06:57 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-29 19:06:57 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-29 19:06:57 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-29 19:06:57 --> User found: rikiqa
+DEBUG - 2025-11-29 19:06:57 --> Password hash in DB: $2y$10$o3mykfGetOmADVM/LOGG1.TQTwu1wD240/ZC53QfjS2pIuFl4/mPG
+DEBUG - 2025-11-29 19:06:57 --> Password verification: SUCCESS
+DEBUG - 2025-11-29 19:06:57 --> Session set successfully: Array
+(
+    [user_id] => 25
+    [username] => rikiqa
+    [role] => qa
+    [nama_lengkap] => rikiqa
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-29 19:06:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:06:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-29 19:06:59 --> ErrorException: Undefined array key "kode_batch"
+[Method: GET, Route: report]
+in APPPATH\Views\report\index.php on line 132.
+ 1 APPPATH\Views\report\index.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "kode_batch"', 'D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\app\\Views\\report\\index.php', 132)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\app\\Views\\report\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('report/index', [], true)
+ 5 APPPATH\Controllers\Report.php(59): view('report/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Report->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Report))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+DEBUG - 2025-11-29 19:07:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-29 19:07:04 --> ErrorException: Undefined array key "kode_batch"
+[Method: GET, Route: report]
+in APPPATH\Views\report\index.php on line 132.
+ 1 APPPATH\Views\report\index.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "kode_batch"', 'D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\app\\Views\\report\\index.php', 132)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\app\\Views\\report\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('report/index', [], true)
+ 5 APPPATH\Controllers\Report.php(59): view('report/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Report->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Report))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+DEBUG - 2025-11-29 19:07:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:07:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-29 19:07:07 --> ErrorException: Undefined array key "kode_batch"
+[Method: GET, Route: report]
+in APPPATH\Views\report\index.php on line 132.
+ 1 APPPATH\Views\report\index.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "kode_batch"', 'D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\app\\Views\\report\\index.php', 132)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\app\\Views\\report\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('report/index', [], true)
+ 5 APPPATH\Controllers\Report.php(59): view('report/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Report->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Report))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+DEBUG - 2025-11-29 19:07:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-29 19:07:15 --> ErrorException: Undefined array key "kode_batch"
+[Method: GET, Route: report]
+in APPPATH\Views\report\index.php on line 132.
+ 1 APPPATH\Views\report\index.php(132): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "kode_batch"', 'D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\app\\Views\\report\\index.php', 132)
+ 2 SYSTEMPATH\View\View.php(226): include('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\app\\Views\\report\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('report/index', [], true)
+ 5 APPPATH\Controllers\Report.php(59): view('report/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Report->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Report))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+DEBUG - 2025-11-29 19:07:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:07:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:07:59 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-29 19:07:59 --> Method: GET
+DEBUG - 2025-11-29 19:07:59 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-29 19:07:59 --> Displaying login form
+DEBUG - 2025-11-29 19:07:59 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-29 19:08:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:04 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-29 19:08:04 --> Method: POST
+DEBUG - 2025-11-29 19:08:04 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-29 19:08:04 --> POST request detected
+DEBUG - 2025-11-29 19:08:04 --> POST data: Array
+(
+    [username] => rikimanager
+    [password] => rikimanager
+)
+
+DEBUG - 2025-11-29 19:08:04 --> Login attempt - Username: 'rikimanager', Password: 'rikimanager'
+DEBUG - 2025-11-29 19:08:04 --> All users in DB: 5
+DEBUG - 2025-11-29 19:08:04 --> User: admin (active: 1)
+DEBUG - 2025-11-29 19:08:04 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-29 19:08:04 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-29 19:08:04 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-29 19:08:04 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-29 19:08:04 --> User found: rikimanager
+DEBUG - 2025-11-29 19:08:04 --> Password hash in DB: $2y$10$Ok5umVw48e.udcE7RxRyguqnV/g8uLlOC2NLw9rSjAls2sCkBi/1e
+DEBUG - 2025-11-29 19:08:04 --> Password verification: SUCCESS
+DEBUG - 2025-11-29 19:08:04 --> Session set successfully: Array
+(
+    [user_id] => 24
+    [username] => rikimanager
+    [role] => manager_produksi
+    [nama_lengkap] => rikimanager
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-29 19:08:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:07 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-29 19:08:07 --> Method: GET
+DEBUG - 2025-11-29 19:08:07 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-29 19:08:07 --> Displaying login form
+DEBUG - 2025-11-29 19:08:07 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-29 19:08:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:14 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-29 19:08:14 --> Method: POST
+DEBUG - 2025-11-29 19:08:14 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-29 19:08:14 --> POST request detected
+DEBUG - 2025-11-29 19:08:14 --> POST data: Array
+(
+    [username] => rikiproduksi
+    [password] => rikiproduksi
+)
+
+DEBUG - 2025-11-29 19:08:14 --> Login attempt - Username: 'rikiproduksi', Password: 'rikiproduksi'
+DEBUG - 2025-11-29 19:08:14 --> All users in DB: 5
+DEBUG - 2025-11-29 19:08:14 --> User: admin (active: 1)
+DEBUG - 2025-11-29 19:08:14 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-29 19:08:14 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-29 19:08:14 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-29 19:08:14 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-29 19:08:14 --> User found: rikiproduksi
+DEBUG - 2025-11-29 19:08:14 --> Password hash in DB: $2y$10$ikVbCNB.K8c2Xu6aSiUBPeP0r.Ly/DeAE3mJyvm3PcgHm2mq2vch2
+DEBUG - 2025-11-29 19:08:14 --> Password verification: SUCCESS
+DEBUG - 2025-11-29 19:08:14 --> Session set successfully: Array
+(
+    [user_id] => 23
+    [username] => rikiproduksi
+    [role] => staff_produksi
+    [nama_lengkap] => rikiproduksi
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-29 19:08:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:30 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-29 19:08:30 --> Method: GET
+DEBUG - 2025-11-29 19:08:30 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-29 19:08:30 --> Displaying login form
+DEBUG - 2025-11-29 19:08:30 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-29 19:08:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:39 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-29 19:08:39 --> Method: POST
+DEBUG - 2025-11-29 19:08:39 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-29 19:08:39 --> POST request detected
+DEBUG - 2025-11-29 19:08:39 --> POST data: Array
+(
+    [username] => rikiqa
+    [password] => rikiqa
+)
+
+DEBUG - 2025-11-29 19:08:39 --> Login attempt - Username: 'rikiqa', Password: 'rikiqa'
+DEBUG - 2025-11-29 19:08:39 --> All users in DB: 5
+DEBUG - 2025-11-29 19:08:39 --> User: admin (active: 1)
+DEBUG - 2025-11-29 19:08:39 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-29 19:08:39 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-29 19:08:39 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-29 19:08:39 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-29 19:08:39 --> User found: rikiqa
+DEBUG - 2025-11-29 19:08:39 --> Password hash in DB: $2y$10$o3mykfGetOmADVM/LOGG1.TQTwu1wD240/ZC53QfjS2pIuFl4/mPG
+DEBUG - 2025-11-29 19:08:39 --> Password verification: SUCCESS
+DEBUG - 2025-11-29 19:08:39 --> Session set successfully: Array
+(
+    [user_id] => 25
+    [username] => rikiqa
+    [role] => qa
+    [nama_lengkap] => rikiqa
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-29 19:08:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:08:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:09:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:09:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:09:22 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-29 19:09:22 --> Method: GET
+DEBUG - 2025-11-29 19:09:22 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-29 19:09:22 --> Displaying login form
+DEBUG - 2025-11-29 19:09:22 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-29 19:09:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:09:30 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-29 19:09:30 --> Method: POST
+DEBUG - 2025-11-29 19:09:30 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-29 19:09:30 --> POST request detected
+DEBUG - 2025-11-29 19:09:30 --> POST data: Array
+(
+    [username] => rikisetiyopambudi
+    [password] => rikisetiyopambudi
+)
+
+DEBUG - 2025-11-29 19:09:30 --> Login attempt - Username: 'rikisetiyopambudi', Password: 'rikisetiyopambudi'
+DEBUG - 2025-11-29 19:09:30 --> All users in DB: 5
+DEBUG - 2025-11-29 19:09:30 --> User: admin (active: 1)
+DEBUG - 2025-11-29 19:09:30 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-29 19:09:30 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-29 19:09:30 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-29 19:09:30 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-29 19:09:30 --> User found: rikisetiyopambudi
+DEBUG - 2025-11-29 19:09:30 --> Password hash in DB: $2y$10$cCsFbzS14W6wIr72nH1pz.B80aqEGIEPGwStXv3CB2pMu7IeumXvy
+DEBUG - 2025-11-29 19:09:30 --> Password verification: SUCCESS
+DEBUG - 2025-11-29 19:09:30 --> Session set successfully: Array
+(
+    [user_id] => 22
+    [username] => rikisetiyopambudi
+    [role] => admin
+    [nama_lengkap] => rikisetiyopambudi
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-29 19:09:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:09:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:10:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:10:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:10:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:10:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:10:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:10:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:11:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:11:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:11:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:11:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:11:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:11:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:11:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-29 19:11:06 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "rejection/logs.php"
+[Method: GET, Route: rejection/logs/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('rejection/logs.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('rejection/logs', [], true)
+ 3 APPPATH\Controllers\Rejection.php(126): view('rejection/logs', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Rejection->logs('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rejection))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+DEBUG - 2025-11-29 19:11:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:11:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:12:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:12:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-29 19:12:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "rejection/approve.php"
+[Method: GET, Route: rejection/approve/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('rejection/approve.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('rejection/approve', [], true)
+ 3 APPPATH\Controllers\Rejection.php(114): view('rejection/approve', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Rejection->approve('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rejection))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('D:\\Application\\laragon\\laragon\\www\\kp-system-rejection\\public\\index.php')
+DEBUG - 2025-11-29 19:12:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:13:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:13:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:13:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:13:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:13:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:13:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:14:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:15:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:15:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:15:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:15:59 --> === REJECTION APPROVE START ===
+DEBUG - 2025-11-29 19:15:59 --> Rejection ID: 1
+DEBUG - 2025-11-29 19:15:59 --> Action: approve
+DEBUG - 2025-11-29 19:15:59 --> Notes: sa
+DEBUG - 2025-11-29 19:15:59 --> New status: resolved
+DEBUG - 2025-11-29 19:15:59 --> User ID: 22
+DEBUG - 2025-11-29 19:15:59 --> Update result: true
+ERROR - 2025-11-29 19:15:59 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 D:\Application\laragon\laragon\www\kp-system-rejection\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\Application\laragon\laragon\www\kp-system-rejection\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 D:\Application\laragon\laragon\www\kp-system-rejection\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, false)
+#7 D:\Application\laragon\laragon\www\kp-system-rejection\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 D:\Application\laragon\laragon\www\kp-system-rejection\app\Controllers\Rejection.php(136): CodeIgniter\BaseModel->save(Array)
+#9 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(933): App\Controllers\Rejection->approve('1')
+#10 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rejection))
+#11 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\Application\laragon\laragon\www\kp-system-rejection\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\Application\laragon\laragon\www\kp-system-rejection\system\rewrite.php(44): require_once('D:\\Application\\...')
+#16 {main}
+ERROR - 2025-11-29 19:15:59 --> Exception during approval: Unknown column 'updated_at' in 'field list'
+DEBUG - 2025-11-29 19:15:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:16:38 --> === REJECTION APPROVE START ===
+DEBUG - 2025-11-29 19:16:38 --> Rejection ID: 1
+DEBUG - 2025-11-29 19:16:38 --> Action: approve
+DEBUG - 2025-11-29 19:16:38 --> Notes: sa
+DEBUG - 2025-11-29 19:16:38 --> New status: resolved
+DEBUG - 2025-11-29 19:16:38 --> User ID: 22
+DEBUG - 2025-11-29 19:16:38 --> Update result: true
+ERROR - 2025-11-29 19:16:38 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') VALUES ('1', 'approve', 'sa', '22', '2025-11-29 19:16:38', '2025-11-29 19:16:3' at line 1 in D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 D:\Application\laragon\laragon\www\kp-system-rejection\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\Application\laragon\laragon\www\kp-system-rejection\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 D:\Application\laragon\laragon\www\kp-system-rejection\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, false)
+#7 D:\Application\laragon\laragon\www\kp-system-rejection\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 D:\Application\laragon\laragon\www\kp-system-rejection\app\Controllers\Rejection.php(136): CodeIgniter\BaseModel->save(Array)
+#9 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(933): App\Controllers\Rejection->approve('1')
+#10 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rejection))
+#11 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\Application\laragon\laragon\www\kp-system-rejection\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\Application\laragon\laragon\www\kp-system-rejection\system\rewrite.php(44): require_once('D:\\Application\\...')
+#16 {main}
+ERROR - 2025-11-29 19:16:38 --> Exception during approval: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') VALUES ('1', 'approve', 'sa', '22', '2025-11-29 19:16:38', '2025-11-29 19:16:3' at line 1
+DEBUG - 2025-11-29 19:16:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:16:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:16:48 --> === REJECTION APPROVE START ===
+DEBUG - 2025-11-29 19:16:48 --> Rejection ID: 1
+DEBUG - 2025-11-29 19:16:48 --> Action: approve
+DEBUG - 2025-11-29 19:16:48 --> Notes: sa
+DEBUG - 2025-11-29 19:16:48 --> New status: resolved
+DEBUG - 2025-11-29 19:16:48 --> User ID: 22
+DEBUG - 2025-11-29 19:16:48 --> Update result: true
+ERROR - 2025-11-29 19:16:48 --> mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') VALUES ('1', 'approve', 'sa', '22', '2025-11-29 19:16:48', '2025-11-29 19:16:4' at line 1 in D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 D:\Application\laragon\laragon\www\kp-system-rejection\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 D:\Application\laragon\laragon\www\kp-system-rejection\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\Application\laragon\laragon\www\kp-system-rejection\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 D:\Application\laragon\laragon\www\kp-system-rejection\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, false)
+#7 D:\Application\laragon\laragon\www\kp-system-rejection\system\BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 D:\Application\laragon\laragon\www\kp-system-rejection\app\Controllers\Rejection.php(136): CodeIgniter\BaseModel->save(Array)
+#9 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(933): App\Controllers\Rejection->approve('1')
+#10 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rejection))
+#11 D:\Application\laragon\laragon\www\kp-system-rejection\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 D:\Application\laragon\laragon\www\kp-system-rejection\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 D:\Application\laragon\laragon\www\kp-system-rejection\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 D:\Application\laragon\laragon\www\kp-system-rejection\system\rewrite.php(44): require_once('D:\\Application\\...')
+#16 {main}
+ERROR - 2025-11-29 19:16:48 --> Exception during approval: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ') VALUES ('1', 'approve', 'sa', '22', '2025-11-29 19:16:48', '2025-11-29 19:16:4' at line 1
+DEBUG - 2025-11-29 19:16:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:09 --> === REJECTION APPROVE START ===
+DEBUG - 2025-11-29 19:17:09 --> Rejection ID: 1
+DEBUG - 2025-11-29 19:17:09 --> Action: approve
+DEBUG - 2025-11-29 19:17:09 --> Notes: sa
+DEBUG - 2025-11-29 19:17:09 --> New status: resolved
+DEBUG - 2025-11-29 19:17:09 --> User ID: 22
+DEBUG - 2025-11-29 19:17:09 --> Update result: true
+DEBUG - 2025-11-29 19:17:09 --> Log save result: true
+DEBUG - 2025-11-29 19:17:09 --> Approval successful for rejection 1
+DEBUG - 2025-11-29 19:17:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:17 --> === REJECTION APPROVE START ===
+DEBUG - 2025-11-29 19:17:17 --> Rejection ID: 1
+DEBUG - 2025-11-29 19:17:17 --> Action: approve
+DEBUG - 2025-11-29 19:17:17 --> Notes: sa
+DEBUG - 2025-11-29 19:17:17 --> New status: resolved
+DEBUG - 2025-11-29 19:17:17 --> User ID: 22
+DEBUG - 2025-11-29 19:17:17 --> Update result: true
+DEBUG - 2025-11-29 19:17:17 --> Log save result: true
+DEBUG - 2025-11-29 19:17:17 --> Approval successful for rejection 1
+DEBUG - 2025-11-29 19:17:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:17:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:18:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:18:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:18:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:19:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:19:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:19:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:19:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:19:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-29 19:19:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

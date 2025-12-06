@@ -1,0 +1,1109 @@
+DEBUG - 2025-11-30 09:37:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:38:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:38:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:38:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:39:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:39:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:41:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:41:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-30 09:41:29 --> === REJECTION CREATE ACCESSED ===
+INFO - 2025-11-30 09:41:29 --> Method: GET
+INFO - 2025-11-30 09:41:29 --> User ID: 22
+INFO - 2025-11-30 09:41:29 --> Role: admin
+INFO - 2025-11-30 09:41:30 --> Batches count: 3
+INFO - 2025-11-30 09:41:30 --> Mesin count: 3
+DEBUG - 2025-11-30 09:41:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-30 09:41:39 --> === REJECTION CREATE ACCESSED ===
+INFO - 2025-11-30 09:41:39 --> Method: POST
+INFO - 2025-11-30 09:41:39 --> User ID: 22
+INFO - 2025-11-30 09:41:39 --> Role: admin
+INFO - 2025-11-30 09:41:39 --> Batches count: 3
+INFO - 2025-11-30 09:41:39 --> Mesin count: 3
+DEBUG - 2025-11-30 09:43:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-30 09:43:40 --> === REJECTION CREATE ACCESSED ===
+INFO - 2025-11-30 09:43:40 --> Method: POST
+INFO - 2025-11-30 09:43:40 --> User ID: 22
+INFO - 2025-11-30 09:43:40 --> Role: admin
+INFO - 2025-11-30 09:43:40 --> Batches count: 3
+INFO - 2025-11-30 09:43:40 --> Mesin count: 3
+DEBUG - 2025-11-30 09:43:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-11-30 09:43:49 --> === REJECTION CREATE ACCESSED ===
+INFO - 2025-11-30 09:43:49 --> Method: POST
+INFO - 2025-11-30 09:43:49 --> User ID: 22
+INFO - 2025-11-30 09:43:49 --> Role: admin
+INFO - 2025-11-30 09:43:49 --> Batches count: 3
+INFO - 2025-11-30 09:43:49 --> Mesin count: 3
+DEBUG - 2025-11-30 09:48:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:48:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:48:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:48:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:48:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:48:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:48:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:48:50 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 09:50:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:50:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:53:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:54:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:54:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:54:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:54:30 --> === REJECTION APPROVE START ===
+DEBUG - 2025-11-30 09:54:30 --> Rejection ID: 2
+DEBUG - 2025-11-30 09:54:30 --> Action: approve
+DEBUG - 2025-11-30 09:54:30 --> Notes: Approvved
+DEBUG - 2025-11-30 09:54:30 --> New status: resolved
+DEBUG - 2025-11-30 09:54:30 --> User ID: 22
+DEBUG - 2025-11-30 09:54:30 --> Update result: true
+ERROR - 2025-11-30 09:54:30 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Rejection.php(136): CodeIgniter\BaseModel->save(Array)
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Rejection->approve('2')
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rejection))
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#16 {main}
+ERROR - 2025-11-30 09:54:30 --> Exception during approval: Unknown column 'updated_at' in 'field list'
+DEBUG - 2025-11-30 09:54:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:54:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:54:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:54:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:54:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:54:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:54:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:55:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:55:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:55:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:55:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:55:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:55:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:55:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:55:40 --> === REJECTION APPROVE START ===
+DEBUG - 2025-11-30 09:55:40 --> Rejection ID: 3
+DEBUG - 2025-11-30 09:55:40 --> Action: approve
+DEBUG - 2025-11-30 09:55:40 --> Notes: approved
+DEBUG - 2025-11-30 09:55:40 --> New status: resolved
+DEBUG - 2025-11-30 09:55:40 --> User ID: 22
+DEBUG - 2025-11-30 09:55:40 --> Update result: true
+ERROR - 2025-11-30 09:55:40 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Rejection.php(136): CodeIgniter\BaseModel->save(Array)
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Rejection->approve('3')
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rejection))
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#16 {main}
+ERROR - 2025-11-30 09:55:40 --> Exception during approval: Unknown column 'updated_at' in 'field list'
+DEBUG - 2025-11-30 09:55:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:55:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:41 --> === REJECTION APPROVE START ===
+DEBUG - 2025-11-30 09:57:41 --> Rejection ID: 4
+DEBUG - 2025-11-30 09:57:41 --> Action: approve
+DEBUG - 2025-11-30 09:57:41 --> Notes: approved
+DEBUG - 2025-11-30 09:57:41 --> New status: resolved
+DEBUG - 2025-11-30 09:57:41 --> User ID: 22
+DEBUG - 2025-11-30 09:57:41 --> Update result: true
+ERROR - 2025-11-30 09:57:41 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Rejection.php(136): CodeIgniter\BaseModel->save(Array)
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Rejection->approve('4')
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rejection))
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#16 {main}
+ERROR - 2025-11-30 09:57:41 --> Exception during approval: Unknown column 'updated_at' in 'field list'
+DEBUG - 2025-11-30 09:57:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:57:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:58:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:58:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:58:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:58:38 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 09:59:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:59:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 09:59:58 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 09:59:58 --> Method: GET
+DEBUG - 2025-11-30 09:59:58 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 09:59:58 --> Displaying login form
+DEBUG - 2025-11-30 09:59:58 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:00:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:04 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:00:04 --> Method: POST
+DEBUG - 2025-11-30 10:00:04 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:00:04 --> POST request detected
+DEBUG - 2025-11-30 10:00:04 --> POST data: Array
+(
+    [username] => rikiproduksi
+    [password] => rikiproduksi
+)
+
+DEBUG - 2025-11-30 10:00:04 --> Login attempt - Username: 'rikiproduksi', Password: 'rikiproduksi'
+DEBUG - 2025-11-30 10:00:04 --> All users in DB: 4
+DEBUG - 2025-11-30 10:00:04 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:00:04 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:00:04 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:00:04 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:00:04 --> User found: rikiproduksi
+DEBUG - 2025-11-30 10:00:04 --> Password hash in DB: $2y$10$ikVbCNB.K8c2Xu6aSiUBPeP0r.Ly/DeAE3mJyvm3PcgHm2mq2vch2
+DEBUG - 2025-11-30 10:00:04 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:00:04 --> Session set successfully: Array
+(
+    [user_id] => 23
+    [username] => rikiproduksi
+    [role] => staff_produksi
+    [nama_lengkap] => rikiproduksi
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:00:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:17 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:00:17 --> Method: GET
+DEBUG - 2025-11-30 10:00:17 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:00:17 --> Displaying login form
+DEBUG - 2025-11-30 10:00:17 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:00:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:25 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:00:25 --> Method: POST
+DEBUG - 2025-11-30 10:00:25 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:00:25 --> POST request detected
+DEBUG - 2025-11-30 10:00:25 --> POST data: Array
+(
+    [username] => rikimanager
+    [password] => rikimanager
+)
+
+DEBUG - 2025-11-30 10:00:25 --> Login attempt - Username: 'rikimanager', Password: 'rikimanager'
+DEBUG - 2025-11-30 10:00:25 --> All users in DB: 4
+DEBUG - 2025-11-30 10:00:25 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:00:25 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:00:25 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:00:25 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:00:25 --> User found: rikimanager
+DEBUG - 2025-11-30 10:00:25 --> Password hash in DB: $2y$10$Ok5umVw48e.udcE7RxRyguqnV/g8uLlOC2NLw9rSjAls2sCkBi/1e
+DEBUG - 2025-11-30 10:00:25 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:00:25 --> Session set successfully: Array
+(
+    [user_id] => 24
+    [username] => rikimanager
+    [role] => manager_produksi
+    [nama_lengkap] => rikimanager
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:00:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:39 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:00:39 --> Method: GET
+DEBUG - 2025-11-30 10:00:39 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:00:39 --> Displaying login form
+DEBUG - 2025-11-30 10:00:39 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:00:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:00:45 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:00:45 --> Method: POST
+DEBUG - 2025-11-30 10:00:45 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:00:45 --> POST request detected
+DEBUG - 2025-11-30 10:00:45 --> POST data: Array
+(
+    [username] => rikisetiyopambudi
+    [password] => rikisetiyopambudi
+)
+
+DEBUG - 2025-11-30 10:00:45 --> Login attempt - Username: 'rikisetiyopambudi', Password: 'rikisetiyopambudi'
+DEBUG - 2025-11-30 10:00:45 --> All users in DB: 4
+DEBUG - 2025-11-30 10:00:45 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:00:45 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:00:45 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:00:45 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:00:45 --> User found: rikisetiyopambudi
+DEBUG - 2025-11-30 10:00:45 --> Password hash in DB: $2y$10$cCsFbzS14W6wIr72nH1pz.B80aqEGIEPGwStXv3CB2pMu7IeumXvy
+DEBUG - 2025-11-30 10:00:45 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:00:45 --> Session set successfully: Array
+(
+    [user_id] => 22
+    [username] => rikisetiyopambudi
+    [role] => admin
+    [nama_lengkap] => rikisetiyopambudi
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:00:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:03:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:03:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:03:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:03:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:04:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:04:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:04:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:04:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:04:47 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:05:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:05:17 --> BATCH CREATE START - Method: POST
+DEBUG - 2025-11-30 10:05:17 --> BATCH CREATE - POST data: Array
+(
+    [kode_batch] => BT004
+    [nama_produk] => Cap Kaki 5
+    [mesin_id] => Array
+        (
+            [0] => 4
+            [1] => 5
+        )
+
+    [target_produksi] => 10000
+    [tanggal_mulai] => 2025-11-30
+    [tanggal_selesai] => 2025-12-03
+    [status] => running
+)
+
+ERROR - 2025-11-30 10:05:17 --> mysqli_sql_exception: Table 'kp_system_rejection.batch_mesin' doesn't exist in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `ba...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ba...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ba...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ba...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Batches.php(73): CodeIgniter\Model->insert(Array)
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Batches->create()
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#15 {main}
+CRITICAL - 2025-11-30 10:05:17 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'kp_system_rejection.batch_mesin' doesn't exist
+[Method: POST, Route: batches/create]
+in SYSTEMPATH/Database/BaseConnection.php on line 684.
+ 1 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `batch_mesin` (`batch_id`, `mesin_id`) VALUES (:batch_id:, :mesin_id:)', [...], false)
+ 2 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH/Controllers/Batches.php(73): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Batches->create()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php')
+CRITICAL - 2025-11-30 10:05:17 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'kp_system_rejection.batch_mesin' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 332.
+ 1 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `batch_mesin` (`batch_id`, `mesin_id`) VALUES (6, \'4\')')
+ 2 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `batch_mesin` (`batch_id`, `mesin_id`) VALUES (6, \'4\')')
+ 3 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `batch_mesin` (`batch_id`, `mesin_id`) VALUES (:batch_id:, :mesin_id:)', [...], false)
+ 4 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH/Controllers/Batches.php(73): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Batches->create()
+ 9 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+10 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php')
+CRITICAL - 2025-11-30 10:05:17 --> [Caused by] mysqli_sql_exception: Table 'kp_system_rejection.batch_mesin' doesn't exist
+in SYSTEMPATH/Database/MySQLi/Connection.php on line 327.
+ 1 SYSTEMPATH/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `batch_mesin` (`batch_id`, `mesin_id`) VALUES (6, \'4\')', 0)
+ 2 SYSTEMPATH/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `batch_mesin` (`batch_id`, `mesin_id`) VALUES (6, \'4\')')
+ 3 SYSTEMPATH/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `batch_mesin` (`batch_id`, `mesin_id`) VALUES (6, \'4\')')
+ 4 SYSTEMPATH/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `batch_mesin` (`batch_id`, `mesin_id`) VALUES (:batch_id:, :mesin_id:)', [...], false)
+ 5 SYSTEMPATH/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH/BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH/Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH/Controllers/Batches.php(73): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Batches->create()
+10 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+11 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php')
+DEBUG - 2025-11-30 10:06:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:06:52 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:06:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:06:53 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:06:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:06:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:06:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:06:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:08:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:08:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:08:59 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:09:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:09:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:09:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:09:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:09:07 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:09:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:09:27 --> BATCH CREATE START - Method: POST
+DEBUG - 2025-11-30 10:09:27 --> BATCH CREATE - POST data: Array
+(
+    [kode_batch] => BT004
+    [nama_produk] => Cap Kaki 5
+    [mesin_id] => Array
+        (
+            [0] => 3
+            [1] => 4
+            [2] => 5
+        )
+
+    [target_produksi] => 3900
+    [tanggal_mulai] => 2025-11-30
+    [tanggal_selesai] => 2025-12-03
+    [status] => running
+)
+
+DEBUG - 2025-11-30 10:09:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:09:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:09:31 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-11-30 10:09:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:10:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-30 10:10:22 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`)) in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('DELETE FROM `ba...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `ba...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `ba...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `ba...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Batches.php(154): CodeIgniter\BaseModel->delete(Array)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Batches->delete('5')
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+DEBUG - 2025-11-30 10:10:22 --> DELETE BATCH - FK Constraint error: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`))
+DEBUG - 2025-11-30 10:10:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:10:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-30 10:10:25 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`)) in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('DELETE FROM `ba...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `ba...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `ba...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `ba...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Batches.php(154): CodeIgniter\BaseModel->delete(Array)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Batches->delete('5')
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+DEBUG - 2025-11-30 10:10:25 --> DELETE BATCH - FK Constraint error: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`))
+DEBUG - 2025-11-30 10:10:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:10:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:10:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:10:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-30 10:10:31 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`)) in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('DELETE FROM `ba...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `ba...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `ba...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `ba...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Batches.php(154): CodeIgniter\BaseModel->delete(Array)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Batches->delete('4')
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+DEBUG - 2025-11-30 10:10:31 --> DELETE BATCH - FK Constraint error: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`))
+DEBUG - 2025-11-30 10:10:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:10:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-30 10:10:35 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`)) in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('DELETE FROM `ba...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `ba...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `ba...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `ba...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Batches.php(154): CodeIgniter\BaseModel->delete(Array)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Batches->delete('4')
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+DEBUG - 2025-11-30 10:10:35 --> DELETE BATCH - FK Constraint error: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`))
+DEBUG - 2025-11-30 10:10:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-30 10:10:35 --> ErrorException: Undefined array key "nama_mesin"
+[Method: GET, Route: batches]
+in APPPATH/Views/batches/index.php on line 58.
+ 1 APPPATH/Views/batches/index.php(58): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_mesin"', '/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Views/batches/index.php', 58)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Views/batches/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('batches/index', [], true)
+ 5 APPPATH/Controllers/Batches.php(40): view('batches/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Batches->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php')
+DEBUG - 2025-11-30 10:10:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-30 10:10:39 --> ErrorException: Undefined array key "nama_mesin"
+[Method: GET, Route: batches]
+in APPPATH/Views/batches/index.php on line 58.
+ 1 APPPATH/Views/batches/index.php(58): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_mesin"', '/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Views/batches/index.php', 58)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Views/batches/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('batches/index', [], true)
+ 5 APPPATH/Controllers/Batches.php(40): view('batches/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Batches->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php')
+DEBUG - 2025-11-30 10:10:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-11-30 10:10:41 --> ErrorException: Undefined array key "nama_mesin"
+[Method: GET, Route: batches]
+in APPPATH/Views/batches/index.php on line 58.
+ 1 APPPATH/Views/batches/index.php(58): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nama_mesin"', '/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Views/batches/index.php', 58)
+ 2 SYSTEMPATH/View/View.php(226): include('/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Views/batches/index.php')
+ 3 SYSTEMPATH/View/View.php(229): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():223}()
+ 4 SYSTEMPATH/Common.php(1167): CodeIgniter\View\View->render('batches/index', [], true)
+ 5 APPPATH/Controllers/Batches.php(40): view('batches/index', [...])
+ 6 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Batches->index()
+ 7 SYSTEMPATH/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+ 8 SYSTEMPATH/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH/Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH/rewrite.php(44): require_once('/Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php')
+DEBUG - 2025-11-30 10:10:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:10:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:10:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:10:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-30 10:10:56 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`)) in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('DELETE FROM `ba...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `ba...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `ba...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `ba...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Batches.php(154): CodeIgniter\BaseModel->delete(Array)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Batches->delete('5')
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+DEBUG - 2025-11-30 10:10:56 --> DELETE BATCH - FK Constraint error: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`))
+DEBUG - 2025-11-30 10:10:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-30 10:10:58 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`)) in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('DELETE FROM `ba...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `ba...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `ba...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `ba...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Batches.php(154): CodeIgniter\BaseModel->delete(Array)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Batches->delete('5')
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+DEBUG - 2025-11-30 10:10:58 --> DELETE BATCH - FK Constraint error: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`))
+DEBUG - 2025-11-30 10:10:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:11:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-30 10:11:00 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`)) in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('DELETE FROM `ba...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `ba...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `ba...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `ba...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Batches.php(154): CodeIgniter\BaseModel->delete(Array)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Batches->delete('4')
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+DEBUG - 2025-11-30 10:11:00 --> DELETE BATCH - FK Constraint error: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`))
+DEBUG - 2025-11-30 10:11:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:11:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2025-11-30 10:11:02 --> mysqli_sql_exception: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`)) in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('DELETE FROM `ba...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('DELETE FROM `ba...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('DELETE FROM `ba...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2848): CodeIgniter\Database\BaseConnection->query('DELETE FROM `ba...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(521): CodeIgniter\Database\BaseBuilder->delete()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(1152): CodeIgniter\Model->doDelete(Array, false)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Batches.php(154): CodeIgniter\BaseModel->delete(Array)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Batches->delete('5')
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Batches))
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#14 {main}
+DEBUG - 2025-11-30 10:11:02 --> DELETE BATCH - FK Constraint error: Cannot delete or update a parent row: a foreign key constraint fails (`kp_system_rejection`.`rejection`, CONSTRAINT `rejection_ibfk_1` FOREIGN KEY (`batch_id`) REFERENCES `batches` (`id`))
+DEBUG - 2025-11-30 10:11:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:11:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:11:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:11:57 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:12:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:19 --> BATCH CREATE START - Method: POST
+DEBUG - 2025-11-30 10:12:19 --> BATCH CREATE - POST data: Array
+(
+    [kode_batch] => BT001
+    [nama_produk] => Adem Sari
+    [mesin_id] => Array
+        (
+            [0] => 4
+            [1] => 5
+        )
+
+    [target_produksi] => 3000
+    [tanggal_mulai] => 2025-12-01
+    [tanggal_selesai] => 2025-12-02
+    [status] => planning
+)
+
+DEBUG - 2025-11-30 10:12:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:22 --> BATCH EDIT START - Method: GET
+DEBUG - 2025-11-30 10:12:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:29 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:12:29 --> Method: GET
+DEBUG - 2025-11-30 10:12:29 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:12:29 --> Displaying login form
+DEBUG - 2025-11-30 10:12:29 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:12:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:34 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:12:34 --> Method: POST
+DEBUG - 2025-11-30 10:12:34 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:12:34 --> POST request detected
+DEBUG - 2025-11-30 10:12:34 --> POST data: Array
+(
+    [username] => rikiqa
+    [password] => rikiqa
+)
+
+DEBUG - 2025-11-30 10:12:34 --> Login attempt - Username: 'rikiqa', Password: 'rikiqa'
+DEBUG - 2025-11-30 10:12:34 --> All users in DB: 4
+DEBUG - 2025-11-30 10:12:34 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:12:34 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:12:34 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:12:34 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:12:34 --> User found: rikiqa
+DEBUG - 2025-11-30 10:12:34 --> Password hash in DB: $2y$10$o3mykfGetOmADVM/LOGG1.TQTwu1wD240/ZC53QfjS2pIuFl4/mPG
+DEBUG - 2025-11-30 10:12:34 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:12:34 --> Session set successfully: Array
+(
+    [user_id] => 25
+    [username] => rikiqa
+    [role] => qa
+    [nama_lengkap] => rikiqa
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:12:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:12:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:13:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:14:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:14:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:14:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:14:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:14:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:14:14 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:14:14 --> Method: GET
+DEBUG - 2025-11-30 10:14:14 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:14:14 --> Displaying login form
+DEBUG - 2025-11-30 10:14:14 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:14:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:14:21 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:14:21 --> Method: POST
+DEBUG - 2025-11-30 10:14:21 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:14:21 --> POST request detected
+DEBUG - 2025-11-30 10:14:21 --> POST data: Array
+(
+    [username] => rikiproduksi
+    [password] => rikiproduksi
+)
+
+DEBUG - 2025-11-30 10:14:21 --> Login attempt - Username: 'rikiproduksi', Password: 'rikiproduksi'
+DEBUG - 2025-11-30 10:14:21 --> All users in DB: 4
+DEBUG - 2025-11-30 10:14:21 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:14:21 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:14:21 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:14:21 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:14:21 --> User found: rikiproduksi
+DEBUG - 2025-11-30 10:14:21 --> Password hash in DB: $2y$10$ikVbCNB.K8c2Xu6aSiUBPeP0r.Ly/DeAE3mJyvm3PcgHm2mq2vch2
+DEBUG - 2025-11-30 10:14:21 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:14:21 --> Session set successfully: Array
+(
+    [user_id] => 23
+    [username] => rikiproduksi
+    [role] => staff_produksi
+    [nama_lengkap] => rikiproduksi
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:14:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:10 --> MESIN CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:11 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:12 --> MESIN CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:13 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:13 --> MESIN CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:14 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:14 --> MESIN CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:15 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:15 --> MESIN CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:16 --> BATCH CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:17 --> MESIN CREATE START - Method: GET
+DEBUG - 2025-11-30 10:16:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:16:26 --> MESIN CREATE START - Method: GET
+DEBUG - 2025-11-30 10:17:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:17:42 --> MESIN CREATE START - Method: GET
+DEBUG - 2025-11-30 10:17:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:17:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:17:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:17:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:18:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:18:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:18:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:18:06 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:18:06 --> Method: GET
+DEBUG - 2025-11-30 10:18:06 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:18:06 --> Displaying login form
+DEBUG - 2025-11-30 10:18:06 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:18:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:18:11 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:18:11 --> Method: POST
+DEBUG - 2025-11-30 10:18:11 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:18:11 --> POST request detected
+DEBUG - 2025-11-30 10:18:11 --> POST data: Array
+(
+    [username] => rikimanager
+    [password] => rikimanager
+)
+
+DEBUG - 2025-11-30 10:18:11 --> Login attempt - Username: 'rikimanager', Password: 'rikimanager'
+DEBUG - 2025-11-30 10:18:11 --> All users in DB: 4
+DEBUG - 2025-11-30 10:18:11 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:18:11 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:18:11 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:18:11 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:18:11 --> User found: rikimanager
+DEBUG - 2025-11-30 10:18:11 --> Password hash in DB: $2y$10$Ok5umVw48e.udcE7RxRyguqnV/g8uLlOC2NLw9rSjAls2sCkBi/1e
+DEBUG - 2025-11-30 10:18:11 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:18:11 --> Session set successfully: Array
+(
+    [user_id] => 24
+    [username] => rikimanager
+    [role] => manager_produksi
+    [nama_lengkap] => rikimanager
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:18:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:18:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:18:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:19:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:19:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:20:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:20:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:20:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:20:02 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:20:02 --> Method: GET
+DEBUG - 2025-11-30 10:20:02 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:20:02 --> Displaying login form
+DEBUG - 2025-11-30 10:20:02 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:20:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:20:10 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:20:10 --> Method: POST
+DEBUG - 2025-11-30 10:20:10 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:20:10 --> POST request detected
+DEBUG - 2025-11-30 10:20:10 --> POST data: Array
+(
+    [username] => rikiqa
+    [password] => rikiqa
+)
+
+DEBUG - 2025-11-30 10:20:10 --> Login attempt - Username: 'rikiqa', Password: 'rikiqa'
+DEBUG - 2025-11-30 10:20:10 --> All users in DB: 4
+DEBUG - 2025-11-30 10:20:10 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:20:10 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:20:10 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:20:10 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:20:10 --> User found: rikiqa
+DEBUG - 2025-11-30 10:20:10 --> Password hash in DB: $2y$10$o3mykfGetOmADVM/LOGG1.TQTwu1wD240/ZC53QfjS2pIuFl4/mPG
+DEBUG - 2025-11-30 10:20:10 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:20:10 --> Session set successfully: Array
+(
+    [user_id] => 25
+    [username] => rikiqa
+    [role] => qa
+    [nama_lengkap] => rikiqa
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:20:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:20:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:20:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:20:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:20:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:21:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:21:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:21:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:21:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:21:45 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:21:45 --> Method: GET
+DEBUG - 2025-11-30 10:21:45 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:21:45 --> Displaying login form
+DEBUG - 2025-11-30 10:21:45 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:21:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:21:50 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:21:50 --> Method: POST
+DEBUG - 2025-11-30 10:21:50 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:21:50 --> POST request detected
+DEBUG - 2025-11-30 10:21:50 --> POST data: Array
+(
+    [username] => rikiqa
+    [password] => rikiqa
+)
+
+DEBUG - 2025-11-30 10:21:50 --> Login attempt - Username: 'rikiqa', Password: 'rikiqa'
+DEBUG - 2025-11-30 10:21:50 --> All users in DB: 4
+DEBUG - 2025-11-30 10:21:50 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:21:50 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:21:50 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:21:50 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:21:50 --> User found: rikiqa
+DEBUG - 2025-11-30 10:21:50 --> Password hash in DB: $2y$10$o3mykfGetOmADVM/LOGG1.TQTwu1wD240/ZC53QfjS2pIuFl4/mPG
+DEBUG - 2025-11-30 10:21:50 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:21:50 --> Session set successfully: Array
+(
+    [user_id] => 25
+    [username] => rikiqa
+    [role] => qa
+    [nama_lengkap] => rikiqa
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:21:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:21:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:31 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:22:31 --> Method: GET
+DEBUG - 2025-11-30 10:22:31 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:22:31 --> Displaying login form
+DEBUG - 2025-11-30 10:22:31 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:22:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:37 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:22:37 --> Method: POST
+DEBUG - 2025-11-30 10:22:37 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:22:37 --> POST request detected
+DEBUG - 2025-11-30 10:22:37 --> POST data: Array
+(
+    [username] => rikiproduksi
+    [password] => rikiproduksi
+)
+
+DEBUG - 2025-11-30 10:22:37 --> Login attempt - Username: 'rikiproduksi', Password: 'rikiproduksi'
+DEBUG - 2025-11-30 10:22:37 --> All users in DB: 4
+DEBUG - 2025-11-30 10:22:37 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:22:37 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:22:37 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:22:37 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:22:37 --> User found: rikiproduksi
+DEBUG - 2025-11-30 10:22:37 --> Password hash in DB: $2y$10$ikVbCNB.K8c2Xu6aSiUBPeP0r.Ly/DeAE3mJyvm3PcgHm2mq2vch2
+DEBUG - 2025-11-30 10:22:37 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:22:37 --> Session set successfully: Array
+(
+    [user_id] => 23
+    [username] => rikiproduksi
+    [role] => staff_produksi
+    [nama_lengkap] => rikiproduksi
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:22:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:42 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:22:42 --> Method: GET
+DEBUG - 2025-11-30 10:22:42 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:22:42 --> Displaying login form
+DEBUG - 2025-11-30 10:22:42 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:22:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:47 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:22:47 --> Method: POST
+DEBUG - 2025-11-30 10:22:47 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:22:47 --> POST request detected
+DEBUG - 2025-11-30 10:22:47 --> POST data: Array
+(
+    [username] => rikimanager
+    [password] => rikimanager
+)
+
+DEBUG - 2025-11-30 10:22:47 --> Login attempt - Username: 'rikimanager', Password: 'rikimanager'
+DEBUG - 2025-11-30 10:22:47 --> All users in DB: 4
+DEBUG - 2025-11-30 10:22:47 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:22:47 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:22:47 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:22:47 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:22:47 --> User found: rikimanager
+DEBUG - 2025-11-30 10:22:47 --> Password hash in DB: $2y$10$Ok5umVw48e.udcE7RxRyguqnV/g8uLlOC2NLw9rSjAls2sCkBi/1e
+DEBUG - 2025-11-30 10:22:47 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:22:47 --> Session set successfully: Array
+(
+    [user_id] => 24
+    [username] => rikimanager
+    [role] => manager_produksi
+    [nama_lengkap] => rikimanager
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:22:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:22:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:07 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:24:07 --> Method: GET
+DEBUG - 2025-11-30 10:24:07 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:24:07 --> Displaying login form
+DEBUG - 2025-11-30 10:24:07 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:24:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:12 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:24:12 --> Method: POST
+DEBUG - 2025-11-30 10:24:12 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:24:12 --> POST request detected
+DEBUG - 2025-11-30 10:24:12 --> POST data: Array
+(
+    [username] => rikiqa
+    [password] => rikiqa
+)
+
+DEBUG - 2025-11-30 10:24:12 --> Login attempt - Username: 'rikiqa', Password: 'rikiqa'
+DEBUG - 2025-11-30 10:24:12 --> All users in DB: 4
+DEBUG - 2025-11-30 10:24:12 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:24:12 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:24:12 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:24:12 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:24:12 --> User found: rikiqa
+DEBUG - 2025-11-30 10:24:12 --> Password hash in DB: $2y$10$o3mykfGetOmADVM/LOGG1.TQTwu1wD240/ZC53QfjS2pIuFl4/mPG
+DEBUG - 2025-11-30 10:24:12 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:24:12 --> Session set successfully: Array
+(
+    [user_id] => 25
+    [username] => rikiqa
+    [role] => qa
+    [nama_lengkap] => rikiqa
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:24:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:44 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:24:44 --> Method: GET
+DEBUG - 2025-11-30 10:24:44 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:24:44 --> Displaying login form
+DEBUG - 2025-11-30 10:24:44 --> === AUTH LOGIN END ===
+DEBUG - 2025-11-30 10:24:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:49 --> === AUTH LOGIN START ===
+DEBUG - 2025-11-30 10:24:49 --> Method: POST
+DEBUG - 2025-11-30 10:24:49 --> URL: http://localhost:8080/index.php/login
+DEBUG - 2025-11-30 10:24:49 --> POST request detected
+DEBUG - 2025-11-30 10:24:49 --> POST data: Array
+(
+    [username] => rikimanager
+    [password] => rikimanager
+)
+
+DEBUG - 2025-11-30 10:24:49 --> Login attempt - Username: 'rikimanager', Password: 'rikimanager'
+DEBUG - 2025-11-30 10:24:49 --> All users in DB: 4
+DEBUG - 2025-11-30 10:24:49 --> User: rikisetiyopambudi (active: 1)
+DEBUG - 2025-11-30 10:24:49 --> User: rikiproduksi (active: 1)
+DEBUG - 2025-11-30 10:24:49 --> User: rikimanager (active: 1)
+DEBUG - 2025-11-30 10:24:49 --> User: rikiqa (active: 1)
+DEBUG - 2025-11-30 10:24:49 --> User found: rikimanager
+DEBUG - 2025-11-30 10:24:49 --> Password hash in DB: $2y$10$Ok5umVw48e.udcE7RxRyguqnV/g8uLlOC2NLw9rSjAls2sCkBi/1e
+DEBUG - 2025-11-30 10:24:49 --> Password verification: SUCCESS
+DEBUG - 2025-11-30 10:24:49 --> Session set successfully: Array
+(
+    [user_id] => 24
+    [username] => rikimanager
+    [role] => manager_produksi
+    [nama_lengkap] => rikimanager
+    [logged_in] => 1
+)
+
+DEBUG - 2025-11-30 10:24:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:24:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:25:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:25:05 --> === REJECTION APPROVE START ===
+DEBUG - 2025-11-30 10:25:05 --> Rejection ID: 5
+DEBUG - 2025-11-30 10:25:05 --> Action: approve
+DEBUG - 2025-11-30 10:25:05 --> Notes: Reviewed and Approved
+DEBUG - 2025-11-30 10:25:05 --> New status: resolved
+DEBUG - 2025-11-30 10:25:05 --> User ID: 24
+DEBUG - 2025-11-30 10:25:05 --> Update result: true
+ERROR - 2025-11-30 10:25:05 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Rejection.php(136): CodeIgniter\BaseModel->save(Array)
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Rejection->approve('5')
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rejection))
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#16 {main}
+ERROR - 2025-11-30 10:25:05 --> Exception during approval: Unknown column 'updated_at' in 'field list'
+DEBUG - 2025-11-30 10:25:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:25:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:25:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:25:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:26:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:26:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:26:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:26:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:26:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:26:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:26:44 --> === REJECTION APPROVE START ===
+DEBUG - 2025-11-30 10:26:44 --> Rejection ID: 6
+DEBUG - 2025-11-30 10:26:44 --> Action: approve
+DEBUG - 2025-11-30 10:26:44 --> Notes: sd
+DEBUG - 2025-11-30 10:26:44 --> New status: resolved
+DEBUG - 2025-11-30 10:26:44 --> User ID: 24
+DEBUG - 2025-11-30 10:26:44 --> Update result: true
+ERROR - 2025-11-30 10:26:44 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php:327
+Stack trace:
+#0 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/MySQLi/Connection.php(327): mysqli->query('INSERT INTO `re...', 0)
+#1 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `re...')
+#2 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `re...')
+#3 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Database/BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `re...', Array, false)
+#4 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Model.php(797): CodeIgniter\BaseModel->insert(Array, false)
+#7 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/BaseModel.php(751): CodeIgniter\Model->insert(Array, false)
+#8 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/app/Controllers/Rejection.php(136): CodeIgniter\BaseModel->save(Array)
+#9 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(933): App\Controllers\Rejection->approve('6')
+#10 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Rejection))
+#11 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#12 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(363): CodeIgniter\CodeIgniter->run()
+#13 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#14 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/public/index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#15 /Applications/XAMPP/xamppfiles/htdocs/kp-system-rejection/system/rewrite.php(44): require_once('/Applications/X...')
+#16 {main}
+ERROR - 2025-11-30 10:26:44 --> Exception during approval: Unknown column 'updated_at' in 'field list'
+DEBUG - 2025-11-30 10:26:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-11-30 10:26:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
